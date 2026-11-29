@@ -126,7 +126,7 @@
     "attack_vector": "LOCAL",
     "cwe": "CWE-125",
     "epss": 0.0023,
-    "epss_percentile": 0.08252,
+    "epss_percentile": 0.08248,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -138,7 +138,7 @@
     "attack_vector": "LOCAL",
     "cwe": "CWE-125",
     "epss": 0.00244,
-    "epss_percentile": 0.09426,
+    "epss_percentile": 0.09424,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -150,7 +150,7 @@
     "attack_vector": "LOCAL",
     "cwe": "CWE-120",
     "epss": 0.00262,
-    "epss_percentile": 0.11027,
+    "epss_percentile": 0.11026,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -162,7 +162,7 @@
     "attack_vector": "LOCAL",
     "cwe": "CWE-416",
     "epss": 0.00296,
-    "epss_percentile": 0.14719,
+    "epss_percentile": 0.14711,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -174,7 +174,7 @@
     "attack_vector": "LOCAL",
     "cwe": "NVD-CWE-noinfo",
     "epss": 0.00306,
-    "epss_percentile": 0.15945,
+    "epss_percentile": 0.15915,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -258,7 +258,7 @@
     "attack_vector": "LOCAL",
     "cwe": "CWE-416",
     "epss": 0.00318,
-    "epss_percentile": 0.17205,
+    "epss_percentile": 0.17191,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -270,7 +270,7 @@
     "attack_vector": "LOCAL",
     "cwe": "CWE-476",
     "epss": 0.00305,
-    "epss_percentile": 0.15719,
+    "epss_percentile": 0.1574,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -306,7 +306,7 @@
     "attack_vector": "NETWORK",
     "cwe": "NVD-CWE-noinfo",
     "epss": 0.00802,
-    "epss_percentile": 0.53493,
+    "epss_percentile": 0.53486,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -318,7 +318,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-863",
     "epss": 0.66014,
-    "epss_percentile": 0.99463,
+    "epss_percentile": 0.99462,
     "in_kev": true,
     "kev_date_added": "2023-11-07",
     "ransomware": true
@@ -354,7 +354,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-522",
     "epss": 0.01244,
-    "epss_percentile": 0.69253,
+    "epss_percentile": 0.69252,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -366,7 +366,7 @@
     "attack_vector": "LOCAL",
     "cwe": "CWE-416",
     "epss": 0.00996,
-    "epss_percentile": 0.61657,
+    "epss_percentile": 0.61652,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -378,7 +378,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-89",
     "epss": 0.80879,
-    "epss_percentile": 0.99746,
+    "epss_percentile": 0.99747,
     "in_kev": true,
     "kev_date_added": "2023-06-02",
     "ransomware": true
@@ -414,7 +414,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-20",
     "epss": 0.0071,
-    "epss_percentile": 0.49286,
+    "epss_percentile": 0.49278,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -438,7 +438,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-862",
     "epss": 0.0104,
-    "epss_percentile": 0.6329,
+    "epss_percentile": 0.63284,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -450,7 +450,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-787",
     "epss": 0.52837,
-    "epss_percentile": 0.99226,
+    "epss_percentile": 0.99227,
     "in_kev": true,
     "kev_date_added": "2023-09-13",
     "ransomware": false
@@ -462,7 +462,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-295",
     "epss": 0.0085,
-    "epss_percentile": 0.55666,
+    "epss_percentile": 0.55658,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -486,7 +486,7 @@
     "attack_vector": "NETWORK",
     "cwe": "NVD-CWE-noinfo",
     "epss": 0.01008,
-    "epss_percentile": 0.62101,
+    "epss_percentile": 0.62098,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -498,7 +498,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-284",
     "epss": 0.01008,
-    "epss_percentile": 0.62101,
+    "epss_percentile": 0.62098,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -510,7 +510,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-281",
     "epss": 0.00572,
-    "epss_percentile": 0.41236,
+    "epss_percentile": 0.41229,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -534,7 +534,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-200",
     "epss": 0.00763,
-    "epss_percentile": 0.51763,
+    "epss_percentile": 0.51757,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -546,7 +546,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-20",
     "epss": 0.00899,
-    "epss_percentile": 0.57661,
+    "epss_percentile": 0.57656,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -558,7 +558,7 @@
     "attack_vector": "LOCAL",
     "cwe": "CWE-416",
     "epss": 0.00321,
-    "epss_percentile": 0.17582,
+    "epss_percentile": 0.17575,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -570,7 +570,7 @@
     "attack_vector": "LOCAL",
     "cwe": "CWE-787",
     "epss": 0.00305,
-    "epss_percentile": 0.15739,
+    "epss_percentile": 0.1572,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -582,7 +582,7 @@
     "attack_vector": "LOCAL",
     "cwe": "CWE-787",
     "epss": 0.00327,
-    "epss_percentile": 0.18296,
+    "epss_percentile": 0.18283,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -594,7 +594,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-440",
     "epss": 0.0215,
-    "epss_percentile": 0.82832,
+    "epss_percentile": 0.82833,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -606,7 +606,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-606",
     "epss": 0.02361,
-    "epss_percentile": 0.84517,
+    "epss_percentile": 0.84518,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -618,7 +618,7 @@
     "attack_vector": "ADJACENT_NETWORK",
     "cwe": "CWE-94",
     "epss": 0.02417,
-    "epss_percentile": 0.84901,
+    "epss_percentile": 0.84903,
     "in_kev": true,
     "kev_date_added": "2024-01-17",
     "ransomware": false
@@ -642,7 +642,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-79",
     "epss": 0.00627,
-    "epss_percentile": 0.44445,
+    "epss_percentile": 0.4444,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -654,7 +654,7 @@
     "attack_vector": "PHYSICAL",
     "cwe": "CWE-613",
     "epss": 0.00797,
-    "epss_percentile": 0.53204,
+    "epss_percentile": 0.53197,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -666,7 +666,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-79",
     "epss": 0.00617,
-    "epss_percentile": 0.43893,
+    "epss_percentile": 0.43886,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -678,7 +678,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-79",
     "epss": 0.00566,
-    "epss_percentile": 0.40792,
+    "epss_percentile": 0.40782,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -690,7 +690,7 @@
     "attack_vector": "LOCAL",
     "cwe": "CWE-862",
     "epss": 0.00286,
-    "epss_percentile": 0.13772,
+    "epss_percentile": 0.13769,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -702,7 +702,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-843",
     "epss": 0.00773,
-    "epss_percentile": 0.52186,
+    "epss_percentile": 0.52182,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -714,7 +714,7 @@
     "attack_vector": "LOCAL",
     "cwe": "CWE-476",
     "epss": 0.03407,
-    "epss_percentile": 0.89654,
+    "epss_percentile": 0.89652,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -726,7 +726,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-416",
     "epss": 0.00677,
-    "epss_percentile": 0.47472,
+    "epss_percentile": 0.47431,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -738,7 +738,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-416",
     "epss": 0.00518,
-    "epss_percentile": 0.37392,
+    "epss_percentile": 0.37385,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -750,7 +750,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-295",
     "epss": 0.01192,
-    "epss_percentile": 0.67921,
+    "epss_percentile": 0.67919,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -762,7 +762,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-79",
     "epss": 0.00489,
-    "epss_percentile": 0.34894,
+    "epss_percentile": 0.34869,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -774,7 +774,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-416",
     "epss": 0.00708,
-    "epss_percentile": 0.49166,
+    "epss_percentile": 0.49158,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -786,7 +786,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-436",
     "epss": 0.02002,
-    "epss_percentile": 0.81437,
+    "epss_percentile": 0.81439,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -798,7 +798,7 @@
     "attack_vector": "LOCAL",
     "cwe": "CWE-693",
     "epss": 0.01061,
-    "epss_percentile": 0.64044,
+    "epss_percentile": 0.64035,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -810,7 +810,7 @@
     "attack_vector": "LOCAL",
     "cwe": "CWE-122",
     "epss": 0.01039,
-    "epss_percentile": 0.63277,
+    "epss_percentile": 0.6327,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -822,7 +822,7 @@
     "attack_vector": "LOCAL",
     "cwe": "CWE-416",
     "epss": 0.01061,
-    "epss_percentile": 0.64044,
+    "epss_percentile": 0.64037,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -846,7 +846,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-347",
     "epss": 0.00752,
-    "epss_percentile": 0.51279,
+    "epss_percentile": 0.5127,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -858,7 +858,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-94",
     "epss": 0.01265,
-    "epss_percentile": 0.69792,
+    "epss_percentile": 0.6979,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -870,7 +870,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-94",
     "epss": 0.01342,
-    "epss_percentile": 0.715,
+    "epss_percentile": 0.71497,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -906,7 +906,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-863",
     "epss": 0.0082,
-    "epss_percentile": 0.54387,
+    "epss_percentile": 0.54377,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -930,7 +930,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-601",
     "epss": 0.02807,
-    "epss_percentile": 0.87242,
+    "epss_percentile": 0.87243,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -942,7 +942,7 @@
     "attack_vector": "LOCAL",
     "cwe": "CWE-327",
     "epss": 0.00671,
-    "epss_percentile": 0.47079,
+    "epss_percentile": 0.47037,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -954,7 +954,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-89",
     "epss": 0.00656,
-    "epss_percentile": 0.46251,
+    "epss_percentile": 0.46208,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -966,7 +966,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-444",
     "epss": 0.02106,
-    "epss_percentile": 0.82435,
+    "epss_percentile": 0.82436,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -978,7 +978,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-459",
     "epss": 0.02487,
-    "epss_percentile": 0.85365,
+    "epss_percentile": 0.85366,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -990,7 +990,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-79",
     "epss": 0.00293,
-    "epss_percentile": 0.14385,
+    "epss_percentile": 0.14379,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -1002,7 +1002,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-862",
     "epss": 0.01186,
-    "epss_percentile": 0.67762,
+    "epss_percentile": 0.67758,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -1014,7 +1014,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-20",
     "epss": 0.18593,
-    "epss_percentile": 0.97838,
+    "epss_percentile": 0.97839,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -1026,7 +1026,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-79",
     "epss": 0.00939,
-    "epss_percentile": 0.59413,
+    "epss_percentile": 0.59404,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -1038,7 +1038,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-113",
     "epss": 0.04435,
-    "epss_percentile": 0.92173,
+    "epss_percentile": 0.92175,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -1086,7 +1086,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-426",
     "epss": 0.02803,
-    "epss_percentile": 0.87222,
+    "epss_percentile": 0.87223,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -1098,7 +1098,7 @@
     "attack_vector": "LOCAL",
     "cwe": "CWE-59",
     "epss": 0.00719,
-    "epss_percentile": 0.49718,
+    "epss_percentile": 0.49704,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -1122,7 +1122,7 @@
     "attack_vector": "LOCAL",
     "cwe": "CWE-122",
     "epss": 0.00649,
-    "epss_percentile": 0.45797,
+    "epss_percentile": 0.45796,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -1134,7 +1134,7 @@
     "attack_vector": "LOCAL",
     "cwe": "CWE-131",
     "epss": 0.00267,
-    "epss_percentile": 0.1181,
+    "epss_percentile": 0.11809,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -1146,7 +1146,7 @@
     "attack_vector": "LOCAL",
     "cwe": "CWE-667",
     "epss": 0.00205,
-    "epss_percentile": 0.05912,
+    "epss_percentile": 0.05907,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -1158,7 +1158,7 @@
     "attack_vector": "LOCAL",
     "cwe": "CWE-476",
     "epss": 0.01138,
-    "epss_percentile": 0.66353,
+    "epss_percentile": 0.66351,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -1170,7 +1170,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-89",
     "epss": 0.01161,
-    "epss_percentile": 0.67041,
+    "epss_percentile": 0.67037,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -1182,7 +1182,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-434",
     "epss": 0.01605,
-    "epss_percentile": 0.76276,
+    "epss_percentile": 0.76277,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -1194,7 +1194,7 @@
     "attack_vector": "LOCAL",
     "cwe": "CWE-532",
     "epss": 0.00158,
-    "epss_percentile": 0.02602,
+    "epss_percentile": 0.02598,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -1206,7 +1206,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-20",
     "epss": 0.00988,
-    "epss_percentile": 0.61357,
+    "epss_percentile": 0.61352,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -1218,7 +1218,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-681",
     "epss": 0.00907,
-    "epss_percentile": 0.57998,
+    "epss_percentile": 0.57994,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -1242,7 +1242,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-1286",
     "epss": 0.01008,
-    "epss_percentile": 0.62079,
+    "epss_percentile": 0.62075,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -1254,7 +1254,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-436",
     "epss": 0.00537,
-    "epss_percentile": 0.38797,
+    "epss_percentile": 0.38787,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -1278,7 +1278,7 @@
     "attack_vector": "NETWORK",
     "cwe": "CWE-79",
     "epss": 0.00769,
-    "epss_percentile": 0.52025,
+    "epss_percentile": 0.52022,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false
@@ -1290,7 +1290,7 @@
     "attack_vector": "NETWORK",
     "cwe": "NVD-CWE-noinfo",
     "epss": 0.00815,
-    "epss_percentile": 0.54079,
+    "epss_percentile": 0.54072,
     "in_kev": false,
     "kev_date_added": null,
     "ransomware": false

@@ -285,6 +285,31 @@
       ]
     },
     {
+      "id": "CVE-2025-64459",
+      "affects": [
+        {
+          "ref": "pkg:pypi/django@3.2.0"
+        }
+      ],
+      "analysis": {
+        "state": "in_triage",
+        "detail": "Known vulnerability in a used component; reachability not yet analysed.",
+        "response": [
+          "update"
+        ]
+      },
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64459"
+      },
+      "ratings": [
+        {
+          "score": 9.1,
+          "method": "other"
+        }
+      ]
+    },
+    {
       "id": "CVE-2019-16942",
       "affects": [
         {
@@ -2130,31 +2155,6 @@
       "ratings": [
         {
           "score": 5.3,
-          "method": "other"
-        }
-      ]
-    },
-    {
-      "id": "CVE-2025-64459",
-      "affects": [
-        {
-          "ref": "pkg:pypi/django@3.2.0"
-        }
-      ],
-      "analysis": {
-        "state": "in_triage",
-        "detail": "Known vulnerability in a used component; reachability not yet analysed.",
-        "response": [
-          "update"
-        ]
-      },
-      "source": {
-        "name": "NVD",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64459"
-      },
-      "ratings": [
-        {
-          "score": 9.1,
           "method": "other"
         }
       ]

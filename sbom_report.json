@@ -25,7 +25,7 @@
       "fixes": 71,
       "kev": 1,
       "max_score": 76.6,
-      "risk_total": 3675.6
+      "risk_total": 3675.4
     },
     {
       "component": "django",
@@ -35,7 +35,7 @@
       "fixes": 38,
       "kev": 0,
       "max_score": 73.3,
-      "risk_total": 2183.6
+      "risk_total": 2192.3
     },
     {
       "component": "jackson-databind",
@@ -105,7 +105,7 @@
       "fixes": 11,
       "kev": 0,
       "max_score": 65.9,
-      "risk_total": 557.2
+      "risk_total": 557.1
     },
     {
       "component": "requests",
@@ -377,6 +377,28 @@
       "breakdown": {
         "exploitation": 33.0,
         "severity": 19.6,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
+      "component": "django",
+      "ecosystem": "PyPI",
+      "installed": "3.2.0",
+      "id": "CVE-2025-64459",
+      "osv_id": "GHSA-frmv-pr5f-9mcr",
+      "summary": "Django vulnerable to SQL injection via _connector keyword argument in QuerySet and Q objects.",
+      "cvss": 9.1,
+      "attack_vector": "NETWORK",
+      "fixed_in": "4.2.26",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.19257,
+      "score": 71.5,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 34.3,
+        "severity": 18.2,
         "asset_value": 12,
         "exposure": 7
       }
@@ -2013,28 +2035,6 @@
       "component": "django",
       "ecosystem": "PyPI",
       "installed": "3.2.0",
-      "id": "CVE-2025-64459",
-      "osv_id": "GHSA-frmv-pr5f-9mcr",
-      "summary": "Django vulnerable to SQL injection via _connector keyword argument in QuerySet and Q objects.",
-      "cvss": 9.1,
-      "attack_vector": "NETWORK",
-      "fixed_in": "4.2.26",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.01417,
-      "score": 62.8,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 25.6,
-        "severity": 18.2,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "django",
-      "ecosystem": "PyPI",
-      "installed": "3.2.0",
       "id": "CVE-2021-45116",
       "osv_id": "GHSA-8c5j-9r9f-c6w8",
       "summary": "Information disclosure in Django",
@@ -2924,10 +2924,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00696,
-      "score": 54.4,
+      "score": 54.3,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 17.0,
+        "exploitation": 16.9,
         "severity": 18.4,
         "asset_value": 12,
         "exposure": 7
@@ -3034,10 +3034,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.0068,
-      "score": 53.3,
+      "score": 53.2,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 16.7,
+        "exploitation": 16.6,
         "severity": 17.6,
         "asset_value": 12,
         "exposure": 7
@@ -4442,10 +4442,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00287,
-      "score": 39.1,
+      "score": 39.0,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 4.9,
+        "exploitation": 4.8,
         "severity": 15.2,
         "asset_value": 12,
         "exposure": 7
