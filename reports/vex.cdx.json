@@ -2635,6 +2635,31 @@
       ]
     },
     {
+      "id": "CVE-2023-46136",
+      "affects": [
+        {
+          "ref": "pkg:pypi/werkzeug@1.0.1"
+        }
+      ],
+      "analysis": {
+        "state": "in_triage",
+        "detail": "Known vulnerability in a used component; reachability not yet analysed.",
+        "response": [
+          "update"
+        ]
+      },
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-46136"
+      },
+      "ratings": [
+        {
+          "score": 7.5,
+          "method": "other"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-112393",
       "affects": [
         {
@@ -2735,10 +2760,10 @@
       ]
     },
     {
-      "id": "CVE-2023-46136",
+      "id": "CVE-2023-30861",
       "affects": [
         {
-          "ref": "pkg:pypi/werkzeug@1.0.1"
+          "ref": "pkg:pypi/flask@1.1.2"
         }
       ],
       "analysis": {
@@ -2750,7 +2775,7 @@
       },
       "source": {
         "name": "NVD",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-46136"
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-30861"
       },
       "ratings": [
         {
@@ -2780,31 +2805,6 @@
       "ratings": [
         {
           "score": 4.9,
-          "method": "other"
-        }
-      ]
-    },
-    {
-      "id": "CVE-2023-30861",
-      "affects": [
-        {
-          "ref": "pkg:pypi/flask@1.1.2"
-        }
-      ],
-      "analysis": {
-        "state": "in_triage",
-        "detail": "Known vulnerability in a used component; reachability not yet analysed.",
-        "response": [
-          "update"
-        ]
-      },
-      "source": {
-        "name": "NVD",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-30861"
-      },
-      "ratings": [
-        {
-          "score": 7.5,
           "method": "other"
         }
       ]
@@ -4923,6 +4923,31 @@
       ]
     },
     {
+      "id": "CVE-2026-44431",
+      "affects": [
+        {
+          "ref": "pkg:pypi/urllib3@1.26.4"
+        }
+      ],
+      "analysis": {
+        "state": "in_triage",
+        "detail": "Known vulnerability in a used component; reachability not yet analysed.",
+        "response": [
+          "update"
+        ]
+      },
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44431"
+      },
+      "ratings": [
+        {
+          "score": 5.3,
+          "method": "other"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-69248",
       "affects": [
         {
@@ -5018,31 +5043,6 @@
       "ratings": [
         {
           "score": 2.3,
-          "method": "other"
-        }
-      ]
-    },
-    {
-      "id": "CVE-2026-44431",
-      "affects": [
-        {
-          "ref": "pkg:pypi/urllib3@1.26.4"
-        }
-      ],
-      "analysis": {
-        "state": "in_triage",
-        "detail": "Known vulnerability in a used component; reachability not yet analysed.",
-        "response": [
-          "update"
-        ]
-      },
-      "source": {
-        "name": "NVD",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44431"
-      },
-      "ratings": [
-        {
-          "score": 5.3,
           "method": "other"
         }
       ]

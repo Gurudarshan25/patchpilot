@@ -95,7 +95,7 @@
       "fixes": 10,
       "kev": 0,
       "max_score": 66.7,
-      "risk_total": 509.8
+      "risk_total": 509.9
     },
     {
       "component": "urllib3",
@@ -105,7 +105,7 @@
       "fixes": 11,
       "kev": 0,
       "max_score": 65.9,
-      "risk_total": 557.1
+      "risk_total": 559.1
     },
     {
       "component": "requests",
@@ -115,7 +115,7 @@
       "fixes": 4,
       "kev": 0,
       "max_score": 61.3,
-      "risk_total": 176.7
+      "risk_total": 176.6
     },
     {
       "component": "jinja2",
@@ -134,8 +134,8 @@
       "upgrade_to": "3.1.3",
       "fixes": 2,
       "kev": 0,
-      "max_score": 58.7,
-      "risk_total": 95.3
+      "max_score": 58.8,
+      "risk_total": 95.4
     }
   ],
   "findings": [
@@ -393,7 +393,7 @@
       "fixed_in": "4.2.26",
       "in_kev": false,
       "ransomware": false,
-      "epss": 0.19257,
+      "epss": 0.19496,
       "score": 71.5,
       "priority": "P3",
       "breakdown": {
@@ -2450,6 +2450,28 @@
       }
     },
     {
+      "component": "werkzeug",
+      "ecosystem": "PyPI",
+      "installed": "1.0.1",
+      "id": "CVE-2023-46136",
+      "osv_id": "PYSEC-2023-221",
+      "summary": "",
+      "cvss": 7.5,
+      "attack_vector": "NETWORK",
+      "fixed_in": "2.3.8",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.01372,
+      "score": 59.3,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 25.3,
+        "severity": 15.0,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
       "component": "pillow",
       "ecosystem": "PyPI",
       "installed": "8.1.0",
@@ -2538,22 +2560,22 @@
       }
     },
     {
-      "component": "werkzeug",
+      "component": "flask",
       "ecosystem": "PyPI",
-      "installed": "1.0.1",
-      "id": "CVE-2023-46136",
-      "osv_id": "PYSEC-2023-221",
-      "summary": "",
+      "installed": "1.1.2",
+      "id": "CVE-2023-30861",
+      "osv_id": "GHSA-m2qf-hxjv-5gpq",
+      "summary": "Flask vulnerable to possible disclosure of permanent session cookie due to missing Vary: Cookie header",
       "cvss": 7.5,
       "attack_vector": "NETWORK",
-      "fixed_in": "2.3.8",
+      "fixed_in": "2.2.5",
       "in_kev": false,
       "ransomware": false,
-      "epss": 0.01372,
-      "score": 59.2,
+      "epss": 0.01308,
+      "score": 58.8,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 25.2,
+        "exploitation": 24.8,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -2577,28 +2599,6 @@
       "breakdown": {
         "exploitation": 29.9,
         "severity": 9.8,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "flask",
-      "ecosystem": "PyPI",
-      "installed": "1.1.2",
-      "id": "CVE-2023-30861",
-      "osv_id": "GHSA-m2qf-hxjv-5gpq",
-      "summary": "Flask vulnerable to possible disclosure of permanent session cookie due to missing Vary: Cookie header",
-      "cvss": 7.5,
-      "attack_vector": "NETWORK",
-      "fixed_in": "2.2.5",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.01308,
-      "score": 58.7,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 24.7,
-        "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
       }
@@ -2638,10 +2638,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.01245,
-      "score": 58.2,
+      "score": 58.3,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 24.2,
+        "exploitation": 24.3,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -4398,10 +4398,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00262,
-      "score": 40.3,
+      "score": 40.2,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 3.9,
+        "exploitation": 3.8,
         "severity": 17.4,
         "asset_value": 12,
         "exposure": 7
@@ -4471,6 +4471,28 @@
         "severity": 8.4,
         "asset_value": 12,
         "exposure": 3
+      }
+    },
+    {
+      "component": "urllib3",
+      "ecosystem": "PyPI",
+      "installed": "1.26.4",
+      "id": "CVE-2026-44431",
+      "osv_id": "GHSA-qccp-gfcp-xxvc",
+      "summary": "urllib3: Sensitive headers forwarded across origins in proxied low-level redirects",
+      "cvss": 5.3,
+      "attack_vector": "NETWORK",
+      "fixed_in": "2.7.0",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.00396,
+      "score": 38.5,
+      "priority": "P4",
+      "breakdown": {
+        "exploitation": 8.9,
+        "severity": 10.6,
+        "asset_value": 12,
+        "exposure": 7
       }
     },
     {
@@ -4557,28 +4579,6 @@
       "breakdown": {
         "exploitation": 13.0,
         "severity": 4.6,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "urllib3",
-      "ecosystem": "PyPI",
-      "installed": "1.26.4",
-      "id": "CVE-2026-44431",
-      "osv_id": "GHSA-qccp-gfcp-xxvc",
-      "summary": "urllib3: Sensitive headers forwarded across origins in proxied low-level redirects",
-      "cvss": 5.3,
-      "attack_vector": "NETWORK",
-      "fixed_in": "2.7.0",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.00339,
-      "score": 36.5,
-      "priority": "P4",
-      "breakdown": {
-        "exploitation": 6.9,
-        "severity": 10.6,
         "asset_value": 12,
         "exposure": 7
       }
@@ -4860,10 +4860,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00223,
-      "score": 26.5,
+      "score": 26.4,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 2.7,
+        "exploitation": 2.6,
         "severity": 8.8,
         "asset_value": 12,
         "exposure": 3
