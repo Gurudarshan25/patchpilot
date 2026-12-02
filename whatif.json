@@ -3,31 +3,31 @@
     "hours_per_week": 20,
     "kev_late": 25,
     "p1_late": 15,
-    "all_late": 67
+    "all_late": 81
   },
   {
     "hours_per_week": 30,
-    "kev_late": 25,
-    "p1_late": 15,
-    "all_late": 47
+    "kev_late": 24,
+    "p1_late": 14,
+    "all_late": 54
   },
   {
     "hours_per_week": 40,
     "kev_late": 23,
     "p1_late": 13,
-    "all_late": 34
+    "all_late": 36
   },
   {
     "hours_per_week": 60,
-    "kev_late": 19,
-    "p1_late": 11,
-    "all_late": 22
+    "kev_late": 20,
+    "p1_late": 10,
+    "all_late": 23
   },
   {
     "hours_per_week": 80,
-    "kev_late": 9,
+    "kev_late": 12,
     "p1_late": 9,
-    "all_late": 11
+    "all_late": 15
   },
   {
     "hours_per_week": 120,
