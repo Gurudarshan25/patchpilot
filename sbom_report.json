@@ -25,7 +25,7 @@
       "fixes": 71,
       "kev": 1,
       "max_score": 76.6,
-      "risk_total": 3731.9
+      "risk_total": 3732.0
     },
     {
       "component": "django",
@@ -35,7 +35,7 @@
       "fixes": 38,
       "kev": 0,
       "max_score": 73.4,
-      "risk_total": 2230.5
+      "risk_total": 2230.7
     },
     {
       "component": "jackson-databind",
@@ -74,8 +74,8 @@
       "upgrade_to": "49.0.0",
       "fixes": 14,
       "kev": 0,
-      "max_score": 70.1,
-      "risk_total": 606.6
+      "max_score": 70.2,
+      "risk_total": 606.7
     },
     {
       "component": "lodash",
@@ -95,7 +95,7 @@
       "fixes": 10,
       "kev": 0,
       "max_score": 65.2,
-      "risk_total": 505.1
+      "risk_total": 505.2
     },
     {
       "component": "urllib3",
@@ -558,6 +558,28 @@
       }
     },
     {
+      "component": "cryptography",
+      "ecosystem": "PyPI",
+      "installed": "3.3.1",
+      "id": "CVE-2020-36242",
+      "osv_id": "GHSA-rhm9-p9w5-fwm7",
+      "summary": "PyCA Cryptography symmetrically encrypting large values can lead to integer overflow",
+      "cvss": 9.1,
+      "attack_vector": "NETWORK",
+      "fixed_in": "3.3.2",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.06799,
+      "score": 70.2,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 33.0,
+        "severity": 18.2,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
       "component": "pillow",
       "ecosystem": "PyPI",
       "installed": "8.1.0",
@@ -575,28 +597,6 @@
       "breakdown": {
         "exploitation": 31.5,
         "severity": 19.6,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "cryptography",
-      "ecosystem": "PyPI",
-      "installed": "3.3.1",
-      "id": "CVE-2020-36242",
-      "osv_id": "GHSA-rhm9-p9w5-fwm7",
-      "summary": "PyCA Cryptography symmetrically encrypting large values can lead to integer overflow",
-      "cvss": 9.1,
-      "attack_vector": "NETWORK",
-      "fixed_in": "3.3.2",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.06799,
-      "score": 70.1,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 32.9,
-        "severity": 18.2,
         "asset_value": 12,
         "exposure": 7
       }
@@ -822,6 +822,28 @@
       }
     },
     {
+      "component": "jackson-databind",
+      "ecosystem": "Maven",
+      "installed": "2.9.10",
+      "id": "CVE-2020-36188",
+      "osv_id": "GHSA-f9xh-2qgp-cq57",
+      "summary": "Unsafe Deserialization in jackson-databind",
+      "cvss": 8.1,
+      "attack_vector": "NETWORK",
+      "fixed_in": "2.9.10.8",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.08787,
+      "score": 68.6,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 33.4,
+        "severity": 16.2,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
       "component": "cryptography",
       "ecosystem": "PyPI",
       "installed": "3.3.1",
@@ -839,28 +861,6 @@
       "breakdown": {
         "exploitation": 34.7,
         "severity": 14.8,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "jackson-databind",
-      "ecosystem": "Maven",
-      "installed": "2.9.10",
-      "id": "CVE-2020-36188",
-      "osv_id": "GHSA-f9xh-2qgp-cq57",
-      "summary": "Unsafe Deserialization in jackson-databind",
-      "cvss": 8.1,
-      "attack_vector": "NETWORK",
-      "fixed_in": "2.9.10.8",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.08787,
-      "score": 68.5,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 33.3,
-        "severity": 16.2,
         "asset_value": 12,
         "exposure": 7
       }
@@ -2164,6 +2164,28 @@
       }
     },
     {
+      "component": "django",
+      "ecosystem": "PyPI",
+      "installed": "3.2.0",
+      "id": "CVE-2021-44420",
+      "osv_id": "GHSA-v6rh-hp5x-86rv",
+      "summary": "Potential bypass of an upstream access control based on URL paths in Django",
+      "cvss": 7.3,
+      "attack_vector": "NETWORK",
+      "fixed_in": "3.2.10",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.02088,
+      "score": 62.4,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 28.8,
+        "severity": 14.6,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
       "component": "pillow",
       "ecosystem": "PyPI",
       "installed": "8.1.0",
@@ -2181,28 +2203,6 @@
       "breakdown": {
         "exploitation": 25.0,
         "severity": 18.4,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "django",
-      "ecosystem": "PyPI",
-      "installed": "3.2.0",
-      "id": "CVE-2021-44420",
-      "osv_id": "GHSA-v6rh-hp5x-86rv",
-      "summary": "Potential bypass of an upstream access control based on URL paths in Django",
-      "cvss": 7.3,
-      "attack_vector": "NETWORK",
-      "fixed_in": "3.2.10",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.02088,
-      "score": 62.3,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 28.7,
-        "severity": 14.6,
         "asset_value": 12,
         "exposure": 7
       }
@@ -2252,6 +2252,28 @@
       }
     },
     {
+      "component": "django",
+      "ecosystem": "PyPI",
+      "installed": "3.2.0",
+      "id": "CVE-2021-32052",
+      "osv_id": "GHSA-qm57-vhq3-3fwf",
+      "summary": "Header injection possible in Django",
+      "cvss": 6.1,
+      "attack_vector": "NETWORK",
+      "fixed_in": "3.2.2",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.02715,
+      "score": 61.5,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 30.3,
+        "severity": 12.2,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
       "component": "pillow",
       "ecosystem": "PyPI",
       "installed": "8.1.0",
@@ -2269,28 +2291,6 @@
       "breakdown": {
         "exploitation": 29.5,
         "severity": 13.0,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "django",
-      "ecosystem": "PyPI",
-      "installed": "3.2.0",
-      "id": "CVE-2021-32052",
-      "osv_id": "GHSA-qm57-vhq3-3fwf",
-      "summary": "Header injection possible in Django",
-      "cvss": 6.1,
-      "attack_vector": "NETWORK",
-      "fixed_in": "3.2.2",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.02715,
-      "score": 61.4,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 30.2,
-        "severity": 12.2,
         "asset_value": 12,
         "exposure": 7
       }
@@ -2792,10 +2792,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.03187,
-      "score": 56.9,
+      "score": 57.0,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 30.9,
+        "exploitation": 31.0,
         "severity": 11.0,
         "asset_value": 12,
         "exposure": 3
@@ -3100,10 +3100,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00573,
-      "score": 53.4,
+      "score": 53.5,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 17.0,
+        "exploitation": 17.1,
         "severity": 17.4,
         "asset_value": 12,
         "exposure": 7
@@ -3122,10 +3122,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00573,
-      "score": 53.4,
+      "score": 53.5,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 17.0,
+        "exploitation": 17.1,
         "severity": 17.4,
         "asset_value": 12,
         "exposure": 7
@@ -3330,6 +3330,28 @@
       }
     },
     {
+      "component": "urllib3",
+      "ecosystem": "PyPI",
+      "installed": "1.26.4",
+      "id": "CVE-2024-37891",
+      "osv_id": "GHSA-34jh-p97f-mpxf",
+      "summary": "urllib3's Proxy-Authorization request header isn't stripped during cross-origin redirects",
+      "cvss": 4.4,
+      "attack_vector": "NETWORK",
+      "fixed_in": "1.26.19",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.01141,
+      "score": 51.5,
+      "priority": "P4",
+      "breakdown": {
+        "exploitation": 23.7,
+        "severity": 8.8,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
       "component": "pillow",
       "ecosystem": "PyPI",
       "installed": "8.1.0",
@@ -3347,28 +3369,6 @@
       "breakdown": {
         "exploitation": 14.9,
         "severity": 17.6,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "urllib3",
-      "ecosystem": "PyPI",
-      "installed": "1.26.4",
-      "id": "CVE-2024-37891",
-      "osv_id": "GHSA-34jh-p97f-mpxf",
-      "summary": "urllib3's Proxy-Authorization request header isn't stripped during cross-origin redirects",
-      "cvss": 4.4,
-      "attack_vector": "NETWORK",
-      "fixed_in": "1.26.19",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.01141,
-      "score": 51.4,
-      "priority": "P4",
-      "breakdown": {
-        "exploitation": 23.6,
-        "severity": 8.8,
         "asset_value": 12,
         "exposure": 7
       }
@@ -3408,10 +3408,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00649,
-      "score": 51.1,
+      "score": 51.2,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 18.3,
+        "exploitation": 18.4,
         "severity": 13.8,
         "asset_value": 12,
         "exposure": 7
@@ -3562,10 +3562,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00476,
-      "score": 50.6,
+      "score": 50.5,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 15.0,
+        "exploitation": 14.9,
         "severity": 16.6,
         "asset_value": 12,
         "exposure": 7
@@ -3826,10 +3826,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00547,
-      "score": 48.1,
+      "score": 48.2,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 16.5,
+        "exploitation": 16.6,
         "severity": 12.6,
         "asset_value": 12,
         "exposure": 7
@@ -3914,10 +3914,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.0041,
-      "score": 47.1,
+      "score": 47.0,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 13.1,
+        "exploitation": 13.0,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -4310,10 +4310,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00346,
-      "score": 42.6,
+      "score": 42.5,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 10.6,
+        "exploitation": 10.5,
         "severity": 13.0,
         "asset_value": 12,
         "exposure": 7
@@ -4332,10 +4332,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00396,
-      "score": 42.2,
+      "score": 42.1,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 12.6,
+        "exploitation": 12.5,
         "severity": 10.6,
         "asset_value": 12,
         "exposure": 7
@@ -4697,28 +4697,6 @@
       "component": "cryptography",
       "ecosystem": "PyPI",
       "installed": "3.3.1",
-      "id": "CVE-2026-34073",
-      "osv_id": "GHSA-m959-cc7f-wv43",
-      "summary": "cryptography has incomplete DNS name constraint enforcement on peer names",
-      "cvss": 5.3,
-      "attack_vector": "NETWORK",
-      "fixed_in": "46.0.6",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.00215,
-      "score": 34.1,
-      "priority": "P4",
-      "breakdown": {
-        "exploitation": 4.5,
-        "severity": 10.6,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "cryptography",
-      "ecosystem": "PyPI",
-      "installed": "3.3.1",
       "id": "GHSA-537c-gmf6-5ccf",
       "osv_id": "GHSA-537c-gmf6-5ccf",
       "summary": "Vulnerable OpenSSL included in cryptography wheels",
@@ -4733,6 +4711,28 @@
       "breakdown": {
         "exploitation": 0.0,
         "severity": 15.0,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
+      "component": "cryptography",
+      "ecosystem": "PyPI",
+      "installed": "3.3.1",
+      "id": "CVE-2026-34073",
+      "osv_id": "GHSA-m959-cc7f-wv43",
+      "summary": "cryptography has incomplete DNS name constraint enforcement on peer names",
+      "cvss": 5.3,
+      "attack_vector": "NETWORK",
+      "fixed_in": "46.0.6",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.00215,
+      "score": 34.0,
+      "priority": "P4",
+      "breakdown": {
+        "exploitation": 4.4,
+        "severity": 10.6,
         "asset_value": 12,
         "exposure": 7
       }

@@ -1582,7 +1582,7 @@
         "deadline_date": "2026-10-31"
       },
       {
-        "key": "dev-server|CVE-2023-0286",
+        "key": "db-customers|CVE-2024-22208",
         "priority": "P3",
         "in_kev": false,
         "fixed_on_day": 35,
@@ -1592,7 +1592,7 @@
         "deadline_date": "2026-10-31"
       },
       {
-        "key": "db-customers|CVE-2024-22208",
+        "key": "dev-server|CVE-2023-0286",
         "priority": "P3",
         "in_kev": false,
         "fixed_on_day": 35,

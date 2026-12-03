@@ -245,8 +245,8 @@
           "laptop-fleet|CVE-2024-21384",
           "app-01|CVE-2023-49931",
           "app-01|CVE-2023-49930",
-          "dev-server|CVE-2023-0286",
           "db-customers|CVE-2024-22208",
+          "dev-server|CVE-2023-0286",
           "backup-01|CVE-2024-26924",
           "laptop-fleet|CVE-2024-0807",
           "fw-edge|CVE-2024-0008",
@@ -404,8 +404,8 @@
           "laptop-fleet|CVE-2024-21384",
           "app-01|CVE-2023-49931",
           "app-01|CVE-2023-49930",
-          "dev-server|CVE-2023-0286",
           "db-customers|CVE-2024-22208",
+          "dev-server|CVE-2023-0286",
           "backup-01|CVE-2024-26924"
         ],
         [
@@ -505,10 +505,10 @@
           "laptop-fleet|CVE-2024-1673",
           "db-customers|CVE-2024-24574",
           "laptop-fleet|CVE-2024-21384",
-          "dev-server|CVE-2023-0286"
+          "db-customers|CVE-2024-22208"
         ],
         [
-          "db-customers|CVE-2024-22208",
+          "dev-server|CVE-2023-0286",
           "backup-01|CVE-2024-26924",
           "fw-edge|CVE-2024-0008",
           "db-customers|CVE-2023-51787",
@@ -627,7 +627,7 @@
         33.9,
         44.7,
         53.7,
-        61.3,
+        61.4,
         68.6,
         75.6,
         82.1,
@@ -700,8 +700,8 @@
           "laptop-fleet|CVE-2024-1673",
           "db-customers|CVE-2024-24574",
           "laptop-fleet|CVE-2024-21384",
-          "dev-server|CVE-2023-0286",
           "db-customers|CVE-2024-22208",
+          "dev-server|CVE-2023-0286",
           "backup-01|CVE-2024-26924",
           "fw-edge|CVE-2024-0008",
           "db-customers|CVE-2023-51787",
