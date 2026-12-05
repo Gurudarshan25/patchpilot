@@ -147,7 +147,7 @@
         17.3,
         23.1,
         30.7,
-        43.5,
+        43.6,
         52.6,
         60.8,
         70.9,
@@ -584,8 +584,8 @@
         ],
         [
           "backup-01|CVE-2021-47040",
-          "db-customers|CVE-2024-0394",
           "dev-server|CVE-2021-47216",
+          "db-customers|CVE-2024-0394",
           "dev-server|CVE-2023-52512",
           "db-customers|CVE-2024-0727",
           "backup-01|CVE-2021-46980",
@@ -746,8 +746,8 @@
           "laptop-fleet|CVE-2024-20677",
           "web-shop|CVE-2024-23452",
           "backup-01|CVE-2021-47040",
-          "db-customers|CVE-2024-0394",
-          "dev-server|CVE-2021-47216"
+          "dev-server|CVE-2021-47216",
+          "db-customers|CVE-2024-0394"
         ],
         [
           "dev-server|CVE-2023-52512",
