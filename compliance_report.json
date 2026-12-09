@@ -1702,24 +1702,24 @@
         "deadline_date": "2026-12-30"
       },
       {
-        "key": "db-customers|CVE-2022-3602",
-        "priority": "P2",
-        "in_kev": false,
-        "fixed_on_day": 38,
-        "deadline_day": 7,
-        "late": true,
-        "fix_date": "2026-11-08",
-        "deadline_date": "2026-10-08"
-      },
-      {
         "key": "app-01|CVE-2023-49932",
         "priority": "P4",
         "in_kev": false,
-        "fixed_on_day": 39,
+        "fixed_on_day": 38,
         "deadline_day": 90,
         "late": false,
-        "fix_date": "2026-11-09",
+        "fix_date": "2026-11-08",
         "deadline_date": "2026-12-30"
+      },
+      {
+        "key": "db-customers|CVE-2022-3602",
+        "priority": "P2",
+        "in_kev": false,
+        "fixed_on_day": 39,
+        "deadline_day": 7,
+        "late": true,
+        "fix_date": "2026-11-09",
+        "deadline_date": "2026-10-08"
       },
       {
         "key": "app-01|CVE-2022-42889",
