@@ -721,13 +721,13 @@
       },
       {
         "key": "wiki|CVE-2024-21674",
-        "priority": "P3",
+        "priority": "P4",
         "in_kev": false,
         "fixed_on_day": 55,
-        "deadline_day": 30,
-        "late": true,
+        "deadline_day": 90,
+        "late": false,
         "fix_date": "2026-11-25",
-        "deadline_date": "2026-10-31"
+        "deadline_date": "2026-12-30"
       },
       {
         "key": "dev-server|CVE-2023-0286",
@@ -1482,7 +1482,7 @@
         "deadline_date": "2026-10-31"
       },
       {
-        "key": "web-shop|CVE-2024-24795",
+        "key": "db-customers|CVE-2023-6129",
         "priority": "P3",
         "in_kev": false,
         "fixed_on_day": 31,
@@ -1492,7 +1492,7 @@
         "deadline_date": "2026-10-31"
       },
       {
-        "key": "db-customers|CVE-2023-6129",
+        "key": "db-customers|CVE-2023-6237",
         "priority": "P3",
         "in_kev": false,
         "fixed_on_day": 32,
@@ -1502,7 +1502,7 @@
         "deadline_date": "2026-10-31"
       },
       {
-        "key": "db-customers|CVE-2023-6237",
+        "key": "web-shop|CVE-2024-24795",
         "priority": "P3",
         "in_kev": false,
         "fixed_on_day": 32,
@@ -1592,7 +1592,7 @@
         "deadline_date": "2026-10-31"
       },
       {
-        "key": "dev-server|CVE-2023-0286",
+        "key": "backup-01|CVE-2024-26924",
         "priority": "P3",
         "in_kev": false,
         "fixed_on_day": 35,
@@ -1602,7 +1602,7 @@
         "deadline_date": "2026-10-31"
       },
       {
-        "key": "backup-01|CVE-2024-26924",
+        "key": "dev-server|CVE-2023-0286",
         "priority": "P3",
         "in_kev": false,
         "fixed_on_day": 35,
@@ -1952,24 +1952,24 @@
         "deadline_date": "2026-12-30"
       },
       {
-        "key": "app-01|CVE-2024-2004",
-        "priority": "P4",
-        "in_kev": false,
-        "fixed_on_day": 56,
-        "deadline_day": 90,
-        "late": false,
-        "fix_date": "2026-11-26",
-        "deadline_date": "2026-12-30"
-      },
-      {
         "key": "app-01|CVE-2024-21733",
         "priority": "P3",
         "in_kev": false,
-        "fixed_on_day": 57,
+        "fixed_on_day": 56,
         "deadline_day": 30,
         "late": true,
-        "fix_date": "2026-11-27",
+        "fix_date": "2026-11-26",
         "deadline_date": "2026-10-31"
+      },
+      {
+        "key": "app-01|CVE-2024-2004",
+        "priority": "P4",
+        "in_kev": false,
+        "fixed_on_day": 57,
+        "deadline_day": 90,
+        "late": false,
+        "fix_date": "2026-11-27",
+        "deadline_date": "2026-12-30"
       },
       {
         "key": "web-shop|CVE-2024-1521",
@@ -1992,6 +1992,16 @@
         "deadline_date": "2026-10-31"
       },
       {
+        "key": "backup-01|CVE-2021-47040",
+        "priority": "P4",
+        "in_kev": false,
+        "fixed_on_day": 59,
+        "deadline_day": 90,
+        "late": false,
+        "fix_date": "2026-11-29",
+        "deadline_date": "2026-12-30"
+      },
+      {
         "key": "web-shop|CVE-2024-23452",
         "priority": "P3",
         "in_kev": false,
@@ -2000,16 +2010,6 @@
         "late": true,
         "fix_date": "2026-11-30",
         "deadline_date": "2026-10-31"
-      },
-      {
-        "key": "backup-01|CVE-2021-47040",
-        "priority": "P4",
-        "in_kev": false,
-        "fixed_on_day": 60,
-        "deadline_day": 90,
-        "late": false,
-        "fix_date": "2026-11-30",
-        "deadline_date": "2026-12-30"
       },
       {
         "key": "db-customers|CVE-2024-0394",
@@ -2042,7 +2042,7 @@
         "deadline_date": "2026-12-30"
       },
       {
-        "key": "db-customers|CVE-2024-0727",
+        "key": "laptop-fleet|CVE-2024-26199",
         "priority": "P3",
         "in_kev": false,
         "fixed_on_day": 63,
@@ -2052,24 +2052,24 @@
         "deadline_date": "2026-10-31"
       },
       {
-        "key": "laptop-fleet|CVE-2024-26199",
-        "priority": "P3",
-        "in_kev": false,
-        "fixed_on_day": 64,
-        "deadline_day": 30,
-        "late": true,
-        "fix_date": "2026-12-04",
-        "deadline_date": "2026-10-31"
-      },
-      {
         "key": "backup-01|CVE-2021-46980",
         "priority": "P4",
         "in_kev": false,
-        "fixed_on_day": 65,
+        "fixed_on_day": 63,
         "deadline_day": 90,
         "late": false,
-        "fix_date": "2026-12-05",
+        "fix_date": "2026-12-03",
         "deadline_date": "2026-12-30"
+      },
+      {
+        "key": "db-customers|CVE-2024-0727",
+        "priority": "P3",
+        "in_kev": false,
+        "fixed_on_day": 65,
+        "deadline_day": 30,
+        "late": true,
+        "fix_date": "2026-12-05",
+        "deadline_date": "2026-10-31"
       },
       {
         "key": "web-shop|CVE-2023-49250",
@@ -2133,13 +2133,13 @@
       },
       {
         "key": "wiki|CVE-2024-21674",
-        "priority": "P3",
+        "priority": "P4",
         "in_kev": false,
         "fixed_on_day": 72,
-        "deadline_day": 30,
-        "late": true,
+        "deadline_day": 90,
+        "late": false,
         "fix_date": "2026-12-12",
-        "deadline_date": "2026-10-31"
+        "deadline_date": "2026-12-30"
       },
       {
         "key": "fw-edge|CVE-2024-0010",
@@ -2152,7 +2152,7 @@
         "deadline_date": "2026-12-30"
       },
       {
-        "key": "app-01|CVE-2024-0853",
+        "key": "dev-server|CVE-2024-23752",
         "priority": "P4",
         "in_kev": false,
         "fixed_on_day": 74,
@@ -2162,7 +2162,7 @@
         "deadline_date": "2026-12-30"
       },
       {
-        "key": "dev-server|CVE-2024-23752",
+        "key": "app-01|CVE-2024-0853",
         "priority": "P4",
         "in_kev": false,
         "fixed_on_day": 75,
