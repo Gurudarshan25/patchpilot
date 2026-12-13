@@ -25,7 +25,7 @@
       "fixes": 71,
       "kev": 1,
       "max_score": 76.6,
-      "risk_total": 3735.4
+      "risk_total": 3735.5
     },
     {
       "component": "django",
@@ -35,7 +35,7 @@
       "fixes": 38,
       "kev": 0,
       "max_score": 73.4,
-      "risk_total": 2208.6
+      "risk_total": 2208.7
     },
     {
       "component": "jackson-databind",
@@ -125,7 +125,7 @@
       "fixes": 5,
       "kev": 0,
       "max_score": 61.1,
-      "risk_total": 250.7
+      "risk_total": 250.6
     },
     {
       "component": "flask",
@@ -1713,7 +1713,7 @@
       "fixed_in": "8.3.2",
       "in_kev": false,
       "ransomware": false,
-      "epss": 0.03213,
+      "epss": 0.0324,
       "score": 65.1,
       "priority": "P3",
       "breakdown": {
@@ -1977,7 +1977,7 @@
       "fixed_in": "8.2.0",
       "in_kev": false,
       "ransomware": false,
-      "epss": 0.02469,
+      "epss": 0.02489,
       "score": 63.9,
       "priority": "P3",
       "breakdown": {
@@ -2032,6 +2032,28 @@
       }
     },
     {
+      "component": "pillow",
+      "ecosystem": "PyPI",
+      "installed": "8.1.0",
+      "id": "CVE-2023-50447",
+      "osv_id": "GHSA-3f63-hfp8-52jq",
+      "summary": "Arbitrary Code Execution in Pillow",
+      "cvss": 8.1,
+      "attack_vector": "NETWORK",
+      "fixed_in": "10.2.0",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.01703,
+      "score": 62.7,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 27.5,
+        "severity": 16.2,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
       "component": "django",
       "ecosystem": "PyPI",
       "installed": "3.2.0",
@@ -2054,23 +2076,23 @@
       }
     },
     {
-      "component": "pillow",
+      "component": "django",
       "ecosystem": "PyPI",
-      "installed": "8.1.0",
-      "id": "CVE-2023-50447",
-      "osv_id": "GHSA-3f63-hfp8-52jq",
-      "summary": "Arbitrary Code Execution in Pillow",
-      "cvss": 8.1,
+      "installed": "3.2.0",
+      "id": "CVE-2021-44420",
+      "osv_id": "GHSA-v6rh-hp5x-86rv",
+      "summary": "Potential bypass of an upstream access control based on URL paths in Django",
+      "cvss": 7.3,
       "attack_vector": "NETWORK",
-      "fixed_in": "10.2.0",
+      "fixed_in": "3.2.10",
       "in_kev": false,
       "ransomware": false,
-      "epss": 0.01703,
+      "epss": 0.02129,
       "score": 62.6,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 27.4,
-        "severity": 16.2,
+        "exploitation": 29.0,
+        "severity": 14.6,
         "asset_value": 12,
         "exposure": 7
       }
@@ -2115,28 +2137,6 @@
       "breakdown": {
         "exploitation": 28.5,
         "severity": 15.0,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "django",
-      "ecosystem": "PyPI",
-      "installed": "3.2.0",
-      "id": "CVE-2021-44420",
-      "osv_id": "GHSA-v6rh-hp5x-86rv",
-      "summary": "Potential bypass of an upstream access control based on URL paths in Django",
-      "cvss": 7.3,
-      "attack_vector": "NETWORK",
-      "fixed_in": "3.2.10",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.02088,
-      "score": 62.5,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 28.9,
-        "severity": 14.6,
         "asset_value": 12,
         "exposure": 7
       }
@@ -2453,6 +2453,28 @@
       "component": "pillow",
       "ecosystem": "PyPI",
       "installed": "8.1.0",
+      "id": "CVE-2021-25292",
+      "osv_id": "GHSA-9hx2-hgq2-2g4f",
+      "summary": "Regular Expression Denial of Service (ReDoS) in Pillow",
+      "cvss": 6.5,
+      "attack_vector": "NETWORK",
+      "fixed_in": "8.1.1",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.01748,
+      "score": 59.7,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 27.7,
+        "severity": 13.0,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
+      "component": "pillow",
+      "ecosystem": "PyPI",
+      "installed": "8.1.0",
       "id": "CVE-2023-44271",
       "osv_id": "GHSA-8ghj-p4vj-mr35",
       "summary": "Pillow Denial of Service vulnerability",
@@ -2467,28 +2489,6 @@
       "breakdown": {
         "exploitation": 25.6,
         "severity": 15.0,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "pillow",
-      "ecosystem": "PyPI",
-      "installed": "8.1.0",
-      "id": "CVE-2021-25292",
-      "osv_id": "GHSA-9hx2-hgq2-2g4f",
-      "summary": "Regular Expression Denial of Service (ReDoS) in Pillow",
-      "cvss": 6.5,
-      "attack_vector": "NETWORK",
-      "fixed_in": "8.1.1",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.01734,
-      "score": 59.6,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 27.6,
-        "severity": 13.0,
         "asset_value": 12,
         "exposure": 7
       }
@@ -4464,10 +4464,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00432,
-      "score": 39.6,
+      "score": 39.5,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 13.8,
+        "exploitation": 13.7,
         "severity": 10.8,
         "asset_value": 12,
         "exposure": 3
@@ -4838,10 +4838,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00174,
-      "score": 28.5,
+      "score": 28.4,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 2.5,
+        "exploitation": 2.4,
         "severity": 11.0,
         "asset_value": 12,
         "exposure": 3
