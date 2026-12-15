@@ -45,7 +45,7 @@
       "fixes": 50,
       "kev": 0,
       "max_score": 72.7,
-      "risk_total": 3243.8
+      "risk_total": 3243.7
     },
     {
       "component": "pyyaml",
@@ -75,7 +75,7 @@
       "fixes": 14,
       "kev": 0,
       "max_score": 69.3,
-      "risk_total": 603.5
+      "risk_total": 603.6
     },
     {
       "component": "lodash",
@@ -95,7 +95,7 @@
       "fixes": 10,
       "kev": 0,
       "max_score": 64.8,
-      "risk_total": 506.4
+      "risk_total": 506.5
     },
     {
       "component": "urllib3",
@@ -393,7 +393,7 @@
       "fixed_in": "4.2.26",
       "in_kev": false,
       "ransomware": false,
-      "epss": 0.16997,
+      "epss": 0.17091,
       "score": 71.2,
       "priority": "P3",
       "breakdown": {
@@ -2351,11 +2351,33 @@
       "fixed_in": "4.2.26",
       "in_kev": false,
       "ransomware": false,
-      "epss": 0.01453,
-      "score": 60.2,
+      "epss": 0.01481,
+      "score": 60.3,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 26.2,
+        "exploitation": 26.3,
+        "severity": 15.0,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
+      "component": "werkzeug",
+      "ecosystem": "PyPI",
+      "installed": "1.0.1",
+      "id": "CVE-2023-25577",
+      "osv_id": "GHSA-xg9f-g7g7-2323",
+      "summary": "High resource usage when parsing multipart form data with many fields",
+      "cvss": 7.5,
+      "attack_vector": "NETWORK",
+      "fixed_in": "2.2.3",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.01434,
+      "score": 60.1,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 26.1,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -2400,28 +2422,6 @@
       "priority": "P3",
       "breakdown": {
         "exploitation": 26.1,
-        "severity": 15.0,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "werkzeug",
-      "ecosystem": "PyPI",
-      "installed": "1.0.1",
-      "id": "CVE-2023-25577",
-      "osv_id": "GHSA-xg9f-g7g7-2323",
-      "summary": "High resource usage when parsing multipart form data with many fields",
-      "cvss": 7.5,
-      "attack_vector": "NETWORK",
-      "fixed_in": "2.2.3",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.01434,
-      "score": 60.0,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 26.0,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -2827,6 +2827,28 @@
       "component": "cryptography",
       "ecosystem": "PyPI",
       "installed": "3.3.1",
+      "id": "CVE-2023-49083",
+      "osv_id": "GHSA-jfhm-5ghh-2f97",
+      "summary": "cryptography vulnerable to NULL-dereference when loading PKCS7 certificates",
+      "cvss": 5.9,
+      "attack_vector": "NETWORK",
+      "fixed_in": "41.0.6",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.01183,
+      "score": 55.1,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 24.3,
+        "severity": 11.8,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
+      "component": "cryptography",
+      "ecosystem": "PyPI",
+      "installed": "3.3.1",
       "id": "CVE-2024-0727",
       "osv_id": "GHSA-9v9h-cgj8-h64p",
       "summary": "Null pointer dereference in PKCS12 parsing",
@@ -2843,28 +2865,6 @@
         "severity": 11.0,
         "asset_value": 12,
         "exposure": 3
-      }
-    },
-    {
-      "component": "cryptography",
-      "ecosystem": "PyPI",
-      "installed": "3.3.1",
-      "id": "CVE-2023-49083",
-      "osv_id": "GHSA-jfhm-5ghh-2f97",
-      "summary": "cryptography vulnerable to NULL-dereference when loading PKCS7 certificates",
-      "cvss": 5.9,
-      "attack_vector": "NETWORK",
-      "fixed_in": "41.0.6",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.01183,
-      "score": 55.0,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 24.2,
-        "severity": 11.8,
-        "asset_value": 12,
-        "exposure": 7
       }
     },
     {
@@ -4508,10 +4508,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00288,
-      "score": 37.6,
+      "score": 37.5,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 8.0,
+        "exploitation": 7.9,
         "severity": 10.6,
         "asset_value": 12,
         "exposure": 7
@@ -4684,10 +4684,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00206,
-      "score": 35.1,
+      "score": 35.0,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 3.9,
+        "exploitation": 3.8,
         "severity": 12.2,
         "asset_value": 12,
         "exposure": 7
