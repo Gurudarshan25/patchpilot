@@ -15,7 +15,7 @@
       "fixes": 8,
       "kev": 2,
       "max_score": 84.0,
-      "risk_total": 512.9
+      "risk_total": 513.1
     },
     {
       "component": "pillow",
@@ -25,7 +25,7 @@
       "fixes": 71,
       "kev": 1,
       "max_score": 76.6,
-      "risk_total": 3737.6
+      "risk_total": 3737.8
     },
     {
       "component": "django",
@@ -35,7 +35,7 @@
       "fixes": 44,
       "kev": 0,
       "max_score": 73.4,
-      "risk_total": 2475.0
+      "risk_total": 2475.3
     },
     {
       "component": "jackson-databind",
@@ -75,7 +75,7 @@
       "fixes": 14,
       "kev": 0,
       "max_score": 70.2,
-      "risk_total": 607.4
+      "risk_total": 607.5
     },
     {
       "component": "lodash",
@@ -95,7 +95,7 @@
       "fixes": 10,
       "kev": 0,
       "max_score": 65.3,
-      "risk_total": 507.1
+      "risk_total": 507.2
     },
     {
       "component": "urllib3",
@@ -125,7 +125,7 @@
       "fixes": 5,
       "kev": 0,
       "max_score": 61.1,
-      "risk_total": 252.6
+      "risk_total": 252.7
     },
     {
       "component": "flask",
@@ -1977,11 +1977,11 @@
       "fixed_in": "3.2.19",
       "in_kev": false,
       "ransomware": false,
-      "epss": 0.0138,
-      "score": 64.3,
+      "epss": 0.01391,
+      "score": 64.4,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 25.7,
+        "exploitation": 25.8,
         "severity": 19.6,
         "asset_value": 12,
         "exposure": 7
@@ -2220,10 +2220,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.01947,
-      "score": 62.4,
+      "score": 62.5,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 28.4,
+        "exploitation": 28.5,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -2396,10 +2396,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.01134,
-      "score": 60.4,
+      "score": 60.5,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 23.8,
+        "exploitation": 23.9,
         "severity": 17.6,
         "asset_value": 12,
         "exposure": 7
@@ -2770,10 +2770,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.01364,
-      "score": 57.6,
+      "score": 57.7,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 25.6,
+        "exploitation": 25.7,
         "severity": 13.0,
         "asset_value": 12,
         "exposure": 7
@@ -2836,10 +2836,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.01169,
-      "score": 56.9,
+      "score": 57.0,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 24.1,
+        "exploitation": 24.2,
         "severity": 13.8,
         "asset_value": 12,
         "exposure": 7
@@ -3012,10 +3012,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00603,
-      "score": 54.2,
+      "score": 54.3,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 17.6,
+        "exploitation": 17.7,
         "severity": 17.6,
         "asset_value": 12,
         "exposure": 7
@@ -3452,10 +3452,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00997,
-      "score": 50.9,
+      "score": 51.0,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 22.5,
+        "exploitation": 22.6,
         "severity": 13.4,
         "asset_value": 12,
         "exposure": 3
@@ -3594,6 +3594,28 @@
       }
     },
     {
+      "component": "log4j-core",
+      "ecosystem": "Maven",
+      "installed": "2.14.1",
+      "id": "CVE-2026-34479",
+      "osv_id": "GHSA-h383-gmxw-35v2",
+      "summary": "Apache Log4j 1 to Log4j 2 bridge: silent log event loss in Log4j1XmlLayout due to unescaped XML 1.0 forbidden characters",
+      "cvss": 6.9,
+      "attack_vector": "NETWORK",
+      "fixed_in": "2.25.4",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.00585,
+      "score": 50.2,
+      "priority": "P4",
+      "breakdown": {
+        "exploitation": 17.4,
+        "severity": 13.8,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
       "component": "pillow",
       "ecosystem": "PyPI",
       "installed": "8.1.0",
@@ -3611,28 +3633,6 @@
       "breakdown": {
         "exploitation": 16.1,
         "severity": 15.0,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "log4j-core",
-      "ecosystem": "Maven",
-      "installed": "2.14.1",
-      "id": "CVE-2026-34479",
-      "osv_id": "GHSA-h383-gmxw-35v2",
-      "summary": "Apache Log4j 1 to Log4j 2 bridge: silent log event loss in Log4j1XmlLayout due to unescaped XML 1.0 forbidden characters",
-      "cvss": 6.9,
-      "attack_vector": "NETWORK",
-      "fixed_in": "2.25.4",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.00585,
-      "score": 50.1,
-      "priority": "P4",
-      "breakdown": {
-        "exploitation": 17.3,
-        "severity": 13.8,
         "asset_value": 12,
         "exposure": 7
       }
@@ -3990,6 +3990,28 @@
       }
     },
     {
+      "component": "jinja2",
+      "ecosystem": "PyPI",
+      "installed": "2.11.2",
+      "id": "CVE-2024-56326",
+      "osv_id": "GHSA-q2x7-8rv6-6q7h",
+      "summary": "Jinja has a sandbox breakout through indirect reference to format method",
+      "cvss": 7.8,
+      "attack_vector": "LOCAL",
+      "fixed_in": "3.1.5",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.00522,
+      "score": 46.7,
+      "priority": "P4",
+      "breakdown": {
+        "exploitation": 16.1,
+        "severity": 15.6,
+        "asset_value": 12,
+        "exposure": 3
+      }
+    },
+    {
       "component": "django",
       "ecosystem": "PyPI",
       "installed": "3.2.0",
@@ -4009,28 +4031,6 @@
         "severity": 7.4,
         "asset_value": 12,
         "exposure": 7
-      }
-    },
-    {
-      "component": "jinja2",
-      "ecosystem": "PyPI",
-      "installed": "2.11.2",
-      "id": "CVE-2024-56326",
-      "osv_id": "GHSA-q2x7-8rv6-6q7h",
-      "summary": "Jinja has a sandbox breakout through indirect reference to format method",
-      "cvss": 7.8,
-      "attack_vector": "LOCAL",
-      "fixed_in": "3.1.5",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.00522,
-      "score": 46.6,
-      "priority": "P4",
-      "breakdown": {
-        "exploitation": 16.0,
-        "severity": 15.6,
-        "asset_value": 12,
-        "exposure": 3
       }
     },
     {
@@ -4156,10 +4156,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00509,
-      "score": 45.3,
+      "score": 45.4,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 15.7,
+        "exploitation": 15.8,
         "severity": 10.6,
         "asset_value": 12,
         "exposure": 7
