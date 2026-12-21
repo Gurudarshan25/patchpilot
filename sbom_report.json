@@ -25,7 +25,7 @@
       "fixes": 71,
       "kev": 1,
       "max_score": 76.6,
-      "risk_total": 3736.8
+      "risk_total": 3737.3
     },
     {
       "component": "django",
@@ -45,7 +45,7 @@
       "fixes": 50,
       "kev": 0,
       "max_score": 72.9,
-      "risk_total": 3254.1
+      "risk_total": 3254.2
     },
     {
       "component": "pyyaml",
@@ -75,7 +75,7 @@
       "fixes": 14,
       "kev": 0,
       "max_score": 70.2,
-      "risk_total": 607.4
+      "risk_total": 610.1
     },
     {
       "component": "lodash",
@@ -105,7 +105,7 @@
       "fixes": 11,
       "kev": 0,
       "max_score": 65.0,
-      "risk_total": 569.3
+      "risk_total": 569.5
     },
     {
       "component": "requests",
@@ -724,10 +724,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.12504,
-      "score": 68.9,
+      "score": 69.0,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 33.7,
+        "exploitation": 33.8,
         "severity": 16.2,
         "asset_value": 12,
         "exposure": 7
@@ -2428,6 +2428,28 @@
       }
     },
     {
+      "component": "cryptography",
+      "ecosystem": "PyPI",
+      "installed": "3.3.1",
+      "id": "CVE-2023-50782",
+      "osv_id": "GHSA-3ww4-gg4f-jr7f",
+      "summary": "Python Cryptography package vulnerable to Bleichenbacher timing oracle attack",
+      "cvss": 7.5,
+      "attack_vector": "NETWORK",
+      "fixed_in": "42.0.0",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.01478,
+      "score": 60.4,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 26.4,
+        "severity": 15.0,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
       "component": "pillow",
       "ecosystem": "PyPI",
       "installed": "8.1.0",
@@ -2739,28 +2761,6 @@
       "component": "cryptography",
       "ecosystem": "PyPI",
       "installed": "3.3.1",
-      "id": "CVE-2023-50782",
-      "osv_id": "GHSA-3ww4-gg4f-jr7f",
-      "summary": "Python Cryptography package vulnerable to Bleichenbacher timing oracle attack",
-      "cvss": 7.5,
-      "attack_vector": "NETWORK",
-      "fixed_in": "42.0.0",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.01118,
-      "score": 57.7,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 23.7,
-        "severity": 15.0,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "cryptography",
-      "ecosystem": "PyPI",
-      "installed": "3.3.1",
       "id": "CVE-2023-23931",
       "osv_id": "GHSA-w7pp-m8wf-vj6r",
       "summary": "Cipher.update_into can corrupt memory if passed an immutable python object as the outbuf",
@@ -2858,10 +2858,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00696,
-      "score": 56.5,
+      "score": 56.6,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 19.1,
+        "exploitation": 19.2,
         "severity": 18.4,
         "asset_value": 12,
         "exposure": 7
@@ -3176,6 +3176,28 @@
       }
     },
     {
+      "component": "pillow",
+      "ecosystem": "PyPI",
+      "installed": "8.1.0",
+      "id": "CVE-2026-112397",
+      "osv_id": "GHSA-58r4-6rv3-gfh8",
+      "summary": "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image",
+      "cvss": 8.7,
+      "attack_vector": "NETWORK",
+      "fixed_in": "13.0.0",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.00532,
+      "score": 52.7,
+      "priority": "P4",
+      "breakdown": {
+        "exploitation": 16.3,
+        "severity": 17.4,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
       "component": "requests",
       "ecosystem": "PyPI",
       "installed": "2.25.0",
@@ -3193,28 +3215,6 @@
       "breakdown": {
         "exploitation": 23.0,
         "severity": 10.6,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "pillow",
-      "ecosystem": "PyPI",
-      "installed": "8.1.0",
-      "id": "CVE-2026-112397",
-      "osv_id": "GHSA-58r4-6rv3-gfh8",
-      "summary": "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image",
-      "cvss": 8.7,
-      "attack_vector": "NETWORK",
-      "fixed_in": "13.0.0",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.00532,
-      "score": 52.6,
-      "priority": "P4",
-      "breakdown": {
-        "exploitation": 16.2,
-        "severity": 17.4,
         "asset_value": 12,
         "exposure": 7
       }
@@ -3760,10 +3760,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00532,
-      "score": 49.0,
+      "score": 49.1,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 16.2,
+        "exploitation": 16.3,
         "severity": 13.8,
         "asset_value": 12,
         "exposure": 7
@@ -3782,10 +3782,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00581,
-      "score": 48.8,
+      "score": 48.9,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 17.2,
+        "exploitation": 17.3,
         "severity": 12.6,
         "asset_value": 12,
         "exposure": 7
@@ -3892,10 +3892,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00418,
-      "score": 47.2,
+      "score": 47.3,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 13.2,
+        "exploitation": 13.3,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -4177,11 +4177,11 @@
       "fixed_in": "2.5.0",
       "in_kev": false,
       "ransomware": false,
-      "epss": 0.00494,
-      "score": 45.0,
+      "epss": 0.00503,
+      "score": 45.2,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 15.4,
+        "exploitation": 15.6,
         "severity": 10.6,
         "asset_value": 12,
         "exposure": 7
