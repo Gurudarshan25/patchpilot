@@ -22,10 +22,10 @@
       "ecosystem": "PyPI",
       "installed": "8.1.0",
       "upgrade_to": "13.0.0",
-      "fixes": 71,
+      "fixes": 72,
       "kev": 1,
       "max_score": 76.6,
-      "risk_total": 3737.3
+      "risk_total": 3769.4
     },
     {
       "component": "django",
@@ -134,8 +134,8 @@
       "upgrade_to": "3.1.3",
       "fixes": 2,
       "kev": 0,
-      "max_score": 58.8,
-      "risk_total": 95.2
+      "max_score": 58.9,
+      "risk_total": 95.3
     }
   ],
   "findings": [
@@ -569,7 +569,7 @@
       "fixed_in": "9.0.1",
       "in_kev": false,
       "ransomware": false,
-      "epss": 0.03653,
+      "epss": 0.03684,
       "score": 70.2,
       "priority": "P3",
       "breakdown": {
@@ -701,11 +701,11 @@
       "fixed_in": "8.3.0",
       "in_kev": false,
       "ransomware": false,
-      "epss": 0.02729,
-      "score": 69.0,
+      "epss": 0.02752,
+      "score": 69.1,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 30.4,
+        "exploitation": 30.5,
         "severity": 19.6,
         "asset_value": 12,
         "exposure": 7
@@ -1537,7 +1537,7 @@
       "fixed_in": "8.2.0",
       "in_kev": false,
       "ransomware": false,
-      "epss": 0.02388,
+      "epss": 0.02408,
       "score": 66.9,
       "priority": "P3",
       "breakdown": {
@@ -1559,7 +1559,7 @@
       "fixed_in": "8.2.0",
       "in_kev": false,
       "ransomware": false,
-      "epss": 0.02388,
+      "epss": 0.02408,
       "score": 66.9,
       "priority": "P3",
       "breakdown": {
@@ -1881,6 +1881,28 @@
       "component": "pillow",
       "ecosystem": "PyPI",
       "installed": "8.1.0",
+      "id": "CVE-2021-27923",
+      "osv_id": "GHSA-95q3-8gr9-gm8w",
+      "summary": "Pillow Denial of Service by Uncontrolled Resource Consumption",
+      "cvss": 7.5,
+      "attack_vector": "NETWORK",
+      "fixed_in": "8.1.2",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.03108,
+      "score": 65.0,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 31.0,
+        "severity": 15.0,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
+      "component": "pillow",
+      "ecosystem": "PyPI",
+      "installed": "8.1.0",
       "id": "CVE-2026-112403",
       "osv_id": "GHSA-8g5g-8vmr-9782",
       "summary": "Pillow: Heap buffer overflow in ImagingJpegDecode",
@@ -1895,28 +1917,6 @@
       "breakdown": {
         "exploitation": 27.5,
         "severity": 18.4,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "pillow",
-      "ecosystem": "PyPI",
-      "installed": "8.1.0",
-      "id": "CVE-2021-27923",
-      "osv_id": "GHSA-95q3-8gr9-gm8w",
-      "summary": "Pillow Denial of Service by Uncontrolled Resource Consumption",
-      "cvss": 7.5,
-      "attack_vector": "NETWORK",
-      "fixed_in": "8.1.2",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.03082,
-      "score": 64.9,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 30.9,
-        "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
       }
@@ -2043,7 +2043,7 @@
       "fixed_in": "8.1.1",
       "in_kev": false,
       "ransomware": false,
-      "epss": 0.02381,
+      "epss": 0.02401,
       "score": 63.7,
       "priority": "P3",
       "breakdown": {
@@ -2351,11 +2351,11 @@
       "fixed_in": "8.1.1",
       "in_kev": false,
       "ransomware": false,
-      "epss": 0.01607,
-      "score": 61.0,
+      "epss": 0.01621,
+      "score": 61.1,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 27.0,
+        "exploitation": 27.1,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -2572,10 +2572,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.01348,
-      "score": 59.5,
+      "score": 59.6,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 25.5,
+        "exploitation": 25.6,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -2604,6 +2604,28 @@
       }
     },
     {
+      "component": "flask",
+      "ecosystem": "PyPI",
+      "installed": "1.1.2",
+      "id": "CVE-2023-30861",
+      "osv_id": "GHSA-m2qf-hxjv-5gpq",
+      "summary": "Flask vulnerable to possible disclosure of permanent session cookie due to missing Vary: Cookie header",
+      "cvss": 7.5,
+      "attack_vector": "NETWORK",
+      "fixed_in": "2.2.5",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.0125,
+      "score": 58.9,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 24.9,
+        "severity": 15.0,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
       "component": "django",
       "ecosystem": "PyPI",
       "installed": "3.2.0",
@@ -2621,28 +2643,6 @@
       "breakdown": {
         "exploitation": 29.2,
         "severity": 10.6,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "flask",
-      "ecosystem": "PyPI",
-      "installed": "1.1.2",
-      "id": "CVE-2023-30861",
-      "osv_id": "GHSA-m2qf-hxjv-5gpq",
-      "summary": "Flask vulnerable to possible disclosure of permanent session cookie due to missing Vary: Cookie header",
-      "cvss": 7.5,
-      "attack_vector": "NETWORK",
-      "fixed_in": "2.2.5",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.0125,
-      "score": 58.8,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 24.8,
-        "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
       }
@@ -3583,11 +3583,11 @@
       "fixed_in": "8.2.0",
       "in_kev": false,
       "ransomware": false,
-      "epss": 0.01186,
-      "score": 50.3,
+      "epss": 0.01196,
+      "score": 50.4,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 24.3,
+        "exploitation": 24.4,
         "severity": 11.0,
         "asset_value": 12,
         "exposure": 3
@@ -4909,6 +4909,28 @@
       "breakdown": {
         "exploitation": 8.5,
         "severity": 8.8,
+        "asset_value": 12,
+        "exposure": 3
+      }
+    },
+    {
+      "component": "pillow",
+      "ecosystem": "PyPI",
+      "installed": "8.1.0",
+      "id": "CVE-2026-137940",
+      "osv_id": "GHSA-rr9w-vmjp-9cg9",
+      "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+      "cvss": 5.7,
+      "attack_vector": "LOCAL",
+      "fixed_in": "",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.00235,
+      "score": 31.6,
+      "priority": "P4",
+      "breakdown": {
+        "exploitation": 5.2,
+        "severity": 11.4,
         "asset_value": 12,
         "exposure": 3
       }
