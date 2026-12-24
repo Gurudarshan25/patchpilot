@@ -15,7 +15,7 @@
       "fixes": 8,
       "kev": 2,
       "max_score": 84.0,
-      "risk_total": 513.0
+      "risk_total": 513.1
     },
     {
       "component": "pillow",
@@ -25,7 +25,7 @@
       "fixes": 72,
       "kev": 1,
       "max_score": 76.6,
-      "risk_total": 3769.5
+      "risk_total": 3770.9
     },
     {
       "component": "django",
@@ -35,7 +35,7 @@
       "fixes": 44,
       "kev": 0,
       "max_score": 73.4,
-      "risk_total": 2475.2
+      "risk_total": 2476.2
     },
     {
       "component": "jackson-databind",
@@ -45,7 +45,7 @@
       "fixes": 50,
       "kev": 0,
       "max_score": 72.9,
-      "risk_total": 3254.2
+      "risk_total": 3255.1
     },
     {
       "component": "pyyaml",
@@ -75,7 +75,7 @@
       "fixes": 14,
       "kev": 0,
       "max_score": 70.2,
-      "risk_total": 610.1
+      "risk_total": 610.2
     },
     {
       "component": "lodash",
@@ -95,7 +95,7 @@
       "fixes": 10,
       "kev": 0,
       "max_score": 65.3,
-      "risk_total": 507.1
+      "risk_total": 507.3
     },
     {
       "component": "urllib3",
@@ -105,7 +105,7 @@
       "fixes": 11,
       "kev": 0,
       "max_score": 65.0,
-      "risk_total": 569.6
+      "risk_total": 570.1
     },
     {
       "component": "requests",
@@ -124,8 +124,8 @@
       "upgrade_to": "3.1.6",
       "fixes": 5,
       "kev": 0,
-      "max_score": 61.1,
-      "risk_total": 252.6
+      "max_score": 61.2,
+      "risk_total": 252.9
     },
     {
       "component": "flask",
@@ -1350,6 +1350,28 @@
       }
     },
     {
+      "component": "jackson-databind",
+      "ecosystem": "Maven",
+      "installed": "2.9.10",
+      "id": "CVE-2020-10650",
+      "osv_id": "GHSA-rpr3-cw39-3pxh",
+      "summary": "jackson-databind vulnerable to unsafe deserialization",
+      "cvss": 8.1,
+      "attack_vector": "NETWORK",
+      "fixed_in": "2.9.10.4",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.04479,
+      "score": 67.4,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 32.2,
+        "severity": 16.2,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
       "component": "log4j-core",
       "ecosystem": "Maven",
       "installed": "2.14.1",
@@ -1592,28 +1614,6 @@
       }
     },
     {
-      "component": "jackson-databind",
-      "ecosystem": "Maven",
-      "installed": "2.9.10",
-      "id": "CVE-2020-10650",
-      "osv_id": "GHSA-rpr3-cw39-3pxh",
-      "summary": "jackson-databind vulnerable to unsafe deserialization",
-      "cvss": 8.1,
-      "attack_vector": "NETWORK",
-      "fixed_in": "2.9.10.4",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.03617,
-      "score": 66.7,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 31.5,
-        "severity": 16.2,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
       "component": "django",
       "ecosystem": "PyPI",
       "installed": "3.2.0",
@@ -1758,10 +1758,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.03846,
-      "score": 65.7,
+      "score": 65.8,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 31.7,
+        "exploitation": 31.8,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -1780,10 +1780,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.03846,
-      "score": 65.7,
+      "score": 65.8,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 31.7,
+        "exploitation": 31.8,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -1824,10 +1824,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.0324,
-      "score": 65.1,
+      "score": 65.2,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 31.1,
+        "exploitation": 31.2,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -1881,6 +1881,28 @@
       "component": "pillow",
       "ecosystem": "PyPI",
       "installed": "8.1.0",
+      "id": "CVE-2026-112403",
+      "osv_id": "GHSA-8g5g-8vmr-9782",
+      "summary": "Pillow: Heap buffer overflow in ImagingJpegDecode",
+      "cvss": 9.2,
+      "attack_vector": "NETWORK",
+      "fixed_in": "13.0.0",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.01711,
+      "score": 65.0,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 27.6,
+        "severity": 18.4,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
+      "component": "pillow",
+      "ecosystem": "PyPI",
+      "installed": "8.1.0",
       "id": "CVE-2021-27923",
       "osv_id": "GHSA-95q3-8gr9-gm8w",
       "summary": "Pillow Denial of Service by Uncontrolled Resource Consumption",
@@ -1895,28 +1917,6 @@
       "breakdown": {
         "exploitation": 31.0,
         "severity": 15.0,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "pillow",
-      "ecosystem": "PyPI",
-      "installed": "8.1.0",
-      "id": "CVE-2026-112403",
-      "osv_id": "GHSA-8g5g-8vmr-9782",
-      "summary": "Pillow: Heap buffer overflow in ImagingJpegDecode",
-      "cvss": 9.2,
-      "attack_vector": "NETWORK",
-      "fixed_in": "13.0.0",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.01711,
-      "score": 64.9,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 27.5,
-        "severity": 18.4,
         "asset_value": 12,
         "exposure": 7
       }
@@ -2101,28 +2101,6 @@
       "component": "django",
       "ecosystem": "PyPI",
       "installed": "3.2.0",
-      "id": "CVE-2021-45116",
-      "osv_id": "GHSA-8c5j-9r9f-c6w8",
-      "summary": "Information disclosure in Django",
-      "cvss": 7.5,
-      "attack_vector": "NETWORK",
-      "fixed_in": "3.2.11",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.01978,
-      "score": 62.6,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 28.6,
-        "severity": 15.0,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "django",
-      "ecosystem": "PyPI",
-      "installed": "3.2.0",
       "id": "CVE-2022-22818",
       "osv_id": "GHSA-95rw-fx8r-36v6",
       "summary": "Cross-site Scripting in Django",
@@ -2132,10 +2110,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.03519,
-      "score": 62.6,
+      "score": 62.7,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 31.4,
+        "exploitation": 31.5,
         "severity": 12.2,
         "asset_value": 12,
         "exposure": 7
@@ -2154,11 +2132,55 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.02129,
+      "score": 62.7,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 29.1,
+        "severity": 14.6,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
+      "component": "pillow",
+      "ecosystem": "PyPI",
+      "installed": "8.1.0",
+      "id": "CVE-2026-112900",
+      "osv_id": "GHSA-w889-685w-c8fh",
+      "summary": "Pillow: Argument Injection in Ghostscript call, potentially leading into RCE",
+      "cvss": 9.2,
+      "attack_vector": "NETWORK",
+      "fixed_in": "13.0.0",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.01303,
+      "score": 62.7,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 25.3,
+        "severity": 18.4,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
+      "component": "django",
+      "ecosystem": "PyPI",
+      "installed": "3.2.0",
+      "id": "CVE-2021-45116",
+      "osv_id": "GHSA-8c5j-9r9f-c6w8",
+      "summary": "Information disclosure in Django",
+      "cvss": 7.5,
+      "attack_vector": "NETWORK",
+      "fixed_in": "3.2.11",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.01978,
       "score": 62.6,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 29.0,
-        "severity": 14.6,
+        "exploitation": 28.6,
+        "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
       }
@@ -2181,28 +2203,6 @@
       "breakdown": {
         "exploitation": 27.4,
         "severity": 16.2,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "pillow",
-      "ecosystem": "PyPI",
-      "installed": "8.1.0",
-      "id": "CVE-2026-112900",
-      "osv_id": "GHSA-w889-685w-c8fh",
-      "summary": "Pillow: Argument Injection in Ghostscript call, potentially leading into RCE",
-      "cvss": 9.2,
-      "attack_vector": "NETWORK",
-      "fixed_in": "13.0.0",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.01303,
-      "score": 62.6,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 25.2,
-        "severity": 18.4,
         "asset_value": 12,
         "exposure": 7
       }
@@ -2296,6 +2296,28 @@
       }
     },
     {
+      "component": "jinja2",
+      "ecosystem": "PyPI",
+      "installed": "2.11.2",
+      "id": "CVE-2020-28493",
+      "osv_id": "GHSA-g3rq-g295-4j3m",
+      "summary": "Regular Expression Denial of Service (ReDoS) in Jinja2",
+      "cvss": 5.3,
+      "attack_vector": "NETWORK",
+      "fixed_in": "2.11.3",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.03619,
+      "score": 61.2,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 31.6,
+        "severity": 10.6,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
       "component": "pillow",
       "ecosystem": "PyPI",
       "installed": "8.1.0",
@@ -2313,28 +2335,6 @@
       "breakdown": {
         "exploitation": 27.2,
         "severity": 15.0,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "jinja2",
-      "ecosystem": "PyPI",
-      "installed": "2.11.2",
-      "id": "CVE-2020-28493",
-      "osv_id": "GHSA-g3rq-g295-4j3m",
-      "summary": "Regular Expression Denial of Service (ReDoS) in Jinja2",
-      "cvss": 5.3,
-      "attack_vector": "NETWORK",
-      "fixed_in": "2.11.3",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.03619,
-      "score": 61.1,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 31.5,
-        "severity": 10.6,
         "asset_value": 12,
         "exposure": 7
       }
@@ -2406,6 +2406,28 @@
       }
     },
     {
+      "component": "cryptography",
+      "ecosystem": "PyPI",
+      "installed": "3.3.1",
+      "id": "CVE-2023-50782",
+      "osv_id": "GHSA-3ww4-gg4f-jr7f",
+      "summary": "Python Cryptography package vulnerable to Bleichenbacher timing oracle attack",
+      "cvss": 7.5,
+      "attack_vector": "NETWORK",
+      "fixed_in": "42.0.0",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.01491,
+      "score": 60.5,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 26.5,
+        "severity": 15.0,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
       "component": "lodash",
       "ecosystem": "npm",
       "installed": "4.17.15",
@@ -2440,28 +2462,6 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.01488,
-      "score": 60.4,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 26.4,
-        "severity": 15.0,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "cryptography",
-      "ecosystem": "PyPI",
-      "installed": "3.3.1",
-      "id": "CVE-2023-50782",
-      "osv_id": "GHSA-3ww4-gg4f-jr7f",
-      "summary": "Python Cryptography package vulnerable to Bleichenbacher timing oracle attack",
-      "cvss": 7.5,
-      "attack_vector": "NETWORK",
-      "fixed_in": "42.0.0",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.01478,
       "score": 60.4,
       "priority": "P3",
       "breakdown": {
@@ -2594,10 +2594,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.01288,
-      "score": 59.1,
+      "score": 59.2,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 25.1,
+        "exploitation": 25.2,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -2629,6 +2629,28 @@
       "component": "django",
       "ecosystem": "PyPI",
       "installed": "3.2.0",
+      "id": "CVE-2021-33203",
+      "osv_id": "GHSA-68w8-qjq3-2gfm",
+      "summary": "Path Traversal in Django",
+      "cvss": 4.9,
+      "attack_vector": "NETWORK",
+      "fixed_in": "3.2.4",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.02492,
+      "score": 58.8,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 30.0,
+        "severity": 9.8,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
+      "component": "django",
+      "ecosystem": "PyPI",
+      "installed": "3.2.0",
       "id": "CVE-2026-15830",
       "osv_id": "GHSA-q238-5cxm-5c9h",
       "summary": "Django GeoDjango vulnerable to denial of service through deeply nested geometry collections",
@@ -2651,20 +2673,20 @@
       "component": "django",
       "ecosystem": "PyPI",
       "installed": "3.2.0",
-      "id": "CVE-2021-33203",
-      "osv_id": "GHSA-68w8-qjq3-2gfm",
-      "summary": "Path Traversal in Django",
-      "cvss": 4.9,
+      "id": "CVE-2022-36359",
+      "osv_id": "GHSA-8x94-hmjh-97hq",
+      "summary": "Django vulnerable to Reflected File Download attack",
+      "cvss": 8.8,
       "attack_vector": "NETWORK",
-      "fixed_in": "3.2.4",
+      "fixed_in": "3.2.15",
       "in_kev": false,
       "ransomware": false,
-      "epss": 0.02492,
+      "epss": 0.0095,
       "score": 58.7,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 29.9,
-        "severity": 9.8,
+        "exploitation": 22.1,
+        "severity": 17.6,
         "asset_value": 12,
         "exposure": 7
       }
@@ -2695,28 +2717,6 @@
       "component": "django",
       "ecosystem": "PyPI",
       "installed": "3.2.0",
-      "id": "CVE-2022-36359",
-      "osv_id": "GHSA-8x94-hmjh-97hq",
-      "summary": "Django vulnerable to Reflected File Download attack",
-      "cvss": 8.8,
-      "attack_vector": "NETWORK",
-      "fixed_in": "3.2.15",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.00935,
-      "score": 58.5,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 21.9,
-        "severity": 17.6,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "django",
-      "ecosystem": "PyPI",
-      "installed": "3.2.0",
       "id": "CVE-2024-24680",
       "osv_id": "GHSA-xxj9-f6rv-m3x4",
       "summary": "Django denial-of-service attack in the intcomma template filter",
@@ -2726,10 +2726,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.01606,
-      "score": 57.8,
+      "score": 57.9,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 27.0,
+        "exploitation": 27.1,
         "severity": 11.8,
         "asset_value": 12,
         "exposure": 7
@@ -2871,6 +2871,50 @@
       "component": "urllib3",
       "ecosystem": "PyPI",
       "installed": "1.26.4",
+      "id": "CVE-2025-66471",
+      "osv_id": "GHSA-2xpw-w6gg-jr37",
+      "summary": "urllib3 streaming API improperly handles highly compressed data",
+      "cvss": 8.9,
+      "attack_vector": "NETWORK",
+      "fixed_in": "2.6.0",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.00731,
+      "score": 56.5,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 19.7,
+        "severity": 17.8,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
+      "component": "urllib3",
+      "ecosystem": "PyPI",
+      "installed": "1.26.4",
+      "id": "CVE-2025-66418",
+      "osv_id": "GHSA-gm62-xv2j-4w53",
+      "summary": "urllib3 allows an unbounded number of links in the decompression chain",
+      "cvss": 8.9,
+      "attack_vector": "NETWORK",
+      "fixed_in": "2.6.0",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.00731,
+      "score": 56.5,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 19.7,
+        "severity": 17.8,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
+      "component": "urllib3",
+      "ecosystem": "PyPI",
+      "installed": "1.26.4",
       "id": "CVE-2023-43804",
       "osv_id": "GHSA-v845-jxx5-vc9f",
       "summary": "`Cookie` HTTP header isn't stripped on cross-origin redirects",
@@ -2890,50 +2934,6 @@
       }
     },
     {
-      "component": "urllib3",
-      "ecosystem": "PyPI",
-      "installed": "1.26.4",
-      "id": "CVE-2025-66471",
-      "osv_id": "GHSA-2xpw-w6gg-jr37",
-      "summary": "urllib3 streaming API improperly handles highly compressed data",
-      "cvss": 8.9,
-      "attack_vector": "NETWORK",
-      "fixed_in": "2.6.0",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.00731,
-      "score": 56.4,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 19.6,
-        "severity": 17.8,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "urllib3",
-      "ecosystem": "PyPI",
-      "installed": "1.26.4",
-      "id": "CVE-2025-66418",
-      "osv_id": "GHSA-gm62-xv2j-4w53",
-      "summary": "urllib3 allows an unbounded number of links in the decompression chain",
-      "cvss": 8.9,
-      "attack_vector": "NETWORK",
-      "fixed_in": "2.6.0",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.00731,
-      "score": 56.4,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 19.6,
-        "severity": 17.8,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
       "component": "django",
       "ecosystem": "PyPI",
       "installed": "3.2.0",
@@ -2946,10 +2946,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.01506,
-      "score": 56.1,
+      "score": 56.2,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 26.5,
+        "exploitation": 26.6,
         "severity": 10.6,
         "asset_value": 12,
         "exposure": 7
@@ -3012,10 +3012,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00603,
-      "score": 54.2,
+      "score": 54.3,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 17.6,
+        "exploitation": 17.7,
         "severity": 17.6,
         "asset_value": 12,
         "exposure": 7
@@ -3176,6 +3176,28 @@
       }
     },
     {
+      "component": "pillow",
+      "ecosystem": "PyPI",
+      "installed": "8.1.0",
+      "id": "CVE-2026-112397",
+      "osv_id": "GHSA-58r4-6rv3-gfh8",
+      "summary": "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image",
+      "cvss": 8.7,
+      "attack_vector": "NETWORK",
+      "fixed_in": "13.0.0",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.00532,
+      "score": 52.7,
+      "priority": "P4",
+      "breakdown": {
+        "exploitation": 16.3,
+        "severity": 17.4,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
       "component": "requests",
       "ecosystem": "PyPI",
       "installed": "2.25.0",
@@ -3193,28 +3215,6 @@
       "breakdown": {
         "exploitation": 23.0,
         "severity": 10.6,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "pillow",
-      "ecosystem": "PyPI",
-      "installed": "8.1.0",
-      "id": "CVE-2026-112397",
-      "osv_id": "GHSA-58r4-6rv3-gfh8",
-      "summary": "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image",
-      "cvss": 8.7,
-      "attack_vector": "NETWORK",
-      "fixed_in": "13.0.0",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.00532,
-      "score": 52.6,
-      "priority": "P4",
-      "breakdown": {
-        "exploitation": 16.2,
-        "severity": 17.4,
         "asset_value": 12,
         "exposure": 7
       }
@@ -3320,10 +3320,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.01141,
-      "score": 51.7,
+      "score": 51.8,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 23.9,
+        "exploitation": 24.0,
         "severity": 8.8,
         "asset_value": 12,
         "exposure": 7
@@ -3396,6 +3396,28 @@
       }
     },
     {
+      "component": "jinja2",
+      "ecosystem": "PyPI",
+      "installed": "2.11.2",
+      "id": "CVE-2024-22195",
+      "osv_id": "GHSA-h5c8-rqwp-cp95",
+      "summary": "Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter",
+      "cvss": 5.4,
+      "attack_vector": "NETWORK",
+      "fixed_in": "3.1.3",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.00892,
+      "score": 51.3,
+      "priority": "P4",
+      "breakdown": {
+        "exploitation": 21.5,
+        "severity": 10.8,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
       "component": "pillow",
       "ecosystem": "PyPI",
       "installed": "8.1.0",
@@ -3413,28 +3435,6 @@
       "breakdown": {
         "exploitation": 18.5,
         "severity": 13.8,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "jinja2",
-      "ecosystem": "PyPI",
-      "installed": "2.11.2",
-      "id": "CVE-2024-22195",
-      "osv_id": "GHSA-h5c8-rqwp-cp95",
-      "summary": "Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter",
-      "cvss": 5.4,
-      "attack_vector": "NETWORK",
-      "fixed_in": "3.1.3",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.00892,
-      "score": 51.2,
-      "priority": "P4",
-      "breakdown": {
-        "exploitation": 21.4,
-        "severity": 10.8,
         "asset_value": 12,
         "exposure": 7
       }
@@ -3506,6 +3506,28 @@
       }
     },
     {
+      "component": "urllib3",
+      "ecosystem": "PyPI",
+      "installed": "1.26.4",
+      "id": "CVE-2026-97689",
+      "osv_id": "GHSA-vxq7-64xx-v4gw",
+      "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
+      "cvss": 8.9,
+      "attack_vector": "NETWORK",
+      "fixed_in": "2.8.0",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.0044,
+      "score": 50.8,
+      "priority": "P4",
+      "breakdown": {
+        "exploitation": 14.0,
+        "severity": 17.8,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
       "component": "pillow",
       "ecosystem": "PyPI",
       "installed": "8.1.0",
@@ -3523,28 +3545,6 @@
       "breakdown": {
         "exploitation": 15.0,
         "severity": 16.8,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "urllib3",
-      "ecosystem": "PyPI",
-      "installed": "1.26.4",
-      "id": "CVE-2026-97689",
-      "osv_id": "GHSA-vxq7-64xx-v4gw",
-      "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
-      "cvss": 8.9,
-      "attack_vector": "NETWORK",
-      "fixed_in": "2.8.0",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.0044,
-      "score": 50.7,
-      "priority": "P4",
-      "breakdown": {
-        "exploitation": 13.9,
-        "severity": 17.8,
         "asset_value": 12,
         "exposure": 7
       }
@@ -3606,10 +3606,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00585,
-      "score": 50.1,
+      "score": 50.2,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 17.3,
+        "exploitation": 17.4,
         "severity": 13.8,
         "asset_value": 12,
         "exposure": 7
@@ -3628,10 +3628,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00522,
-      "score": 50.0,
+      "score": 50.1,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 16.0,
+        "exploitation": 16.1,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -3650,10 +3650,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00518,
-      "score": 49.9,
+      "score": 50.0,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 15.9,
+        "exploitation": 16.0,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -3760,10 +3760,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00532,
-      "score": 49.0,
+      "score": 49.1,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 16.2,
+        "exploitation": 16.3,
         "severity": 13.8,
         "asset_value": 12,
         "exposure": 7
@@ -3892,10 +3892,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00418,
-      "score": 47.2,
+      "score": 47.3,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 13.2,
+        "exploitation": 13.3,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -4002,10 +4002,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00781,
-      "score": 46.6,
+      "score": 46.7,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 20.2,
+        "exploitation": 20.3,
         "severity": 7.4,
         "asset_value": 12,
         "exposure": 7
@@ -4024,10 +4024,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00522,
-      "score": 46.6,
+      "score": 46.7,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 16.0,
+        "exploitation": 16.1,
         "severity": 15.6,
         "asset_value": 12,
         "exposure": 3
@@ -4112,10 +4112,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00395,
-      "score": 45.6,
+      "score": 45.7,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 12.4,
+        "exploitation": 12.5,
         "severity": 14.2,
         "asset_value": 12,
         "exposure": 7
@@ -4134,10 +4134,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00732,
-      "score": 45.6,
+      "score": 45.7,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 19.6,
+        "exploitation": 19.7,
         "severity": 11.0,
         "asset_value": 12,
         "exposure": 3
@@ -4156,10 +4156,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00509,
-      "score": 45.3,
+      "score": 45.4,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 15.7,
+        "exploitation": 15.8,
         "severity": 10.6,
         "asset_value": 12,
         "exposure": 7
@@ -4183,6 +4183,28 @@
       "breakdown": {
         "exploitation": 15.6,
         "severity": 10.6,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
+      "component": "pillow",
+      "ecosystem": "PyPI",
+      "installed": "8.1.0",
+      "id": "CVE-2026-96637",
+      "osv_id": "GHSA-g842-9rc4-69pw",
+      "summary": "Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS",
+      "cvss": 7.1,
+      "attack_vector": "NETWORK",
+      "fixed_in": "13.0.0",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.00373,
+      "score": 44.8,
+      "priority": "P4",
+      "breakdown": {
+        "exploitation": 11.6,
+        "severity": 14.2,
         "asset_value": 12,
         "exposure": 7
       }
@@ -4227,28 +4249,6 @@
       "breakdown": {
         "exploitation": 15.1,
         "severity": 10.6,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "pillow",
-      "ecosystem": "PyPI",
-      "installed": "8.1.0",
-      "id": "CVE-2026-96637",
-      "osv_id": "GHSA-g842-9rc4-69pw",
-      "summary": "Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS",
-      "cvss": 7.1,
-      "attack_vector": "NETWORK",
-      "fixed_in": "13.0.0",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.00373,
-      "score": 44.7,
-      "priority": "P4",
-      "breakdown": {
-        "exploitation": 11.5,
-        "severity": 14.2,
         "asset_value": 12,
         "exposure": 7
       }
@@ -4364,6 +4364,28 @@
       }
     },
     {
+      "component": "urllib3",
+      "ecosystem": "PyPI",
+      "installed": "1.26.4",
+      "id": "CVE-2026-44431",
+      "osv_id": "GHSA-qccp-gfcp-xxvc",
+      "summary": "urllib3: Sensitive headers forwarded across origins in proxied low-level redirects",
+      "cvss": 5.3,
+      "attack_vector": "NETWORK",
+      "fixed_in": "2.7.0",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.00403,
+      "score": 42.4,
+      "priority": "P4",
+      "breakdown": {
+        "exploitation": 12.8,
+        "severity": 10.6,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
       "component": "jackson-databind",
       "ecosystem": "Maven",
       "installed": "2.9.10",
@@ -4381,28 +4403,6 @@
       "breakdown": {
         "exploitation": 10.4,
         "severity": 13.0,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "urllib3",
-      "ecosystem": "PyPI",
-      "installed": "1.26.4",
-      "id": "CVE-2026-44431",
-      "osv_id": "GHSA-qccp-gfcp-xxvc",
-      "summary": "urllib3: Sensitive headers forwarded across origins in proxied low-level redirects",
-      "cvss": 5.3,
-      "attack_vector": "NETWORK",
-      "fixed_in": "2.7.0",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.00403,
-      "score": 42.3,
-      "priority": "P4",
-      "breakdown": {
-        "exploitation": 12.7,
-        "severity": 10.6,
         "asset_value": 12,
         "exposure": 7
       }
@@ -4552,10 +4552,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00441,
-      "score": 39.1,
+      "score": 39.2,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 13.9,
+        "exploitation": 14.0,
         "severity": 6.2,
         "asset_value": 12,
         "exposure": 7
@@ -4926,10 +4926,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00235,
-      "score": 31.6,
+      "score": 31.7,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 5.2,
+        "exploitation": 5.3,
         "severity": 11.4,
         "asset_value": 12,
         "exposure": 3
@@ -4948,10 +4948,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00245,
-      "score": 30.9,
+      "score": 31.0,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 5.7,
+        "exploitation": 5.8,
         "severity": 6.2,
         "asset_value": 12,
         "exposure": 7
@@ -4970,10 +4970,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00488,
-      "score": 30.2,
+      "score": 30.3,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 15.2,
+        "exploitation": 15.3,
         "severity": 0,
         "asset_value": 12,
         "exposure": 3
