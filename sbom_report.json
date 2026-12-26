@@ -15,7 +15,7 @@
       "fixes": 8,
       "kev": 2,
       "max_score": 84.0,
-      "risk_total": 513.1
+      "risk_total": 513.0
     },
     {
       "component": "pillow",
@@ -25,7 +25,7 @@
       "fixes": 72,
       "kev": 1,
       "max_score": 76.6,
-      "risk_total": 3771.5
+      "risk_total": 3770.7
     },
     {
       "component": "django",
@@ -35,7 +35,7 @@
       "fixes": 44,
       "kev": 0,
       "max_score": 73.4,
-      "risk_total": 2476.3
+      "risk_total": 2476.1
     },
     {
       "component": "jackson-databind",
@@ -45,7 +45,7 @@
       "fixes": 50,
       "kev": 0,
       "max_score": 72.9,
-      "risk_total": 3255.4
+      "risk_total": 3255.5
     },
     {
       "component": "pyyaml",
@@ -75,7 +75,7 @@
       "fixes": 14,
       "kev": 0,
       "max_score": 70.2,
-      "risk_total": 610.3
+      "risk_total": 610.1
     },
     {
       "component": "lodash",
@@ -95,7 +95,7 @@
       "fixes": 10,
       "kev": 0,
       "max_score": 65.3,
-      "risk_total": 507.5
+      "risk_total": 507.3
     },
     {
       "component": "urllib3",
@@ -125,7 +125,7 @@
       "fixes": 5,
       "kev": 0,
       "max_score": 61.2,
-      "risk_total": 252.9
+      "risk_total": 252.8
     },
     {
       "component": "flask",
@@ -548,10 +548,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.0424,
-      "score": 70.6,
+      "score": 70.7,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 32.0,
+        "exploitation": 32.1,
         "severity": 19.6,
         "asset_value": 12,
         "exposure": 7
@@ -1262,6 +1262,28 @@
       }
     },
     {
+      "component": "pillow",
+      "ecosystem": "PyPI",
+      "installed": "8.1.0",
+      "id": "CVE-2021-25289",
+      "osv_id": "GHSA-57h3-9rgr-c24m",
+      "summary": "Out of bounds write in Pillow",
+      "cvss": 9.8,
+      "attack_vector": "NETWORK",
+      "fixed_in": "8.1.1",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.02056,
+      "score": 67.5,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 28.9,
+        "severity": 19.6,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
       "component": "jackson-databind",
       "ecosystem": "Maven",
       "installed": "2.9.10",
@@ -1279,28 +1301,6 @@
       "breakdown": {
         "exploitation": 30.9,
         "severity": 17.6,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "pillow",
-      "ecosystem": "PyPI",
-      "installed": "8.1.0",
-      "id": "CVE-2021-25289",
-      "osv_id": "GHSA-57h3-9rgr-c24m",
-      "summary": "Out of bounds write in Pillow",
-      "cvss": 9.8,
-      "attack_vector": "NETWORK",
-      "fixed_in": "8.1.1",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.02056,
-      "score": 67.4,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 28.8,
-        "severity": 19.6,
         "asset_value": 12,
         "exposure": 7
       }
@@ -1956,10 +1956,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.02859,
-      "score": 64.6,
+      "score": 64.7,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 30.6,
+        "exploitation": 30.7,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -2484,10 +2484,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.01019,
-      "score": 60.3,
+      "score": 60.2,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 22.9,
+        "exploitation": 22.8,
         "severity": 18.4,
         "asset_value": 12,
         "exposure": 7
@@ -3342,10 +3342,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.0053,
-      "score": 51.7,
+      "score": 51.6,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 16.3,
+        "exploitation": 16.2,
         "severity": 16.4,
         "asset_value": 12,
         "exposure": 7
@@ -3506,28 +3506,6 @@
       }
     },
     {
-      "component": "urllib3",
-      "ecosystem": "PyPI",
-      "installed": "1.26.4",
-      "id": "CVE-2026-97689",
-      "osv_id": "GHSA-vxq7-64xx-v4gw",
-      "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
-      "cvss": 8.9,
-      "attack_vector": "NETWORK",
-      "fixed_in": "2.8.0",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.0044,
-      "score": 50.8,
-      "priority": "P4",
-      "breakdown": {
-        "exploitation": 14.0,
-        "severity": 17.8,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
       "component": "pillow",
       "ecosystem": "PyPI",
       "installed": "8.1.0",
@@ -3545,6 +3523,28 @@
       "breakdown": {
         "exploitation": 15.0,
         "severity": 16.8,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
+      "component": "urllib3",
+      "ecosystem": "PyPI",
+      "installed": "1.26.4",
+      "id": "CVE-2026-97689",
+      "osv_id": "GHSA-vxq7-64xx-v4gw",
+      "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
+      "cvss": 8.9,
+      "attack_vector": "NETWORK",
+      "fixed_in": "2.8.0",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.0044,
+      "score": 50.7,
+      "priority": "P4",
+      "breakdown": {
+        "exploitation": 13.9,
+        "severity": 17.8,
         "asset_value": 12,
         "exposure": 7
       }
@@ -3606,10 +3606,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00585,
-      "score": 50.2,
+      "score": 50.1,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 17.4,
+        "exploitation": 17.3,
         "severity": 13.8,
         "asset_value": 12,
         "exposure": 7
@@ -3628,10 +3628,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00522,
-      "score": 50.1,
+      "score": 50.0,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 16.1,
+        "exploitation": 16.0,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -3650,10 +3650,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00518,
-      "score": 50.0,
+      "score": 49.9,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 16.0,
+        "exploitation": 15.9,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -3672,10 +3672,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00622,
-      "score": 49.7,
+      "score": 49.6,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 18.1,
+        "exploitation": 18.0,
         "severity": 12.6,
         "asset_value": 12,
         "exposure": 7
@@ -3870,10 +3870,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00822,
-      "score": 47.8,
+      "score": 47.7,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 20.8,
+        "exploitation": 20.7,
         "severity": 8.0,
         "asset_value": 12,
         "exposure": 7
@@ -3892,10 +3892,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00418,
-      "score": 47.3,
+      "score": 47.2,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 13.3,
+        "exploitation": 13.2,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -4024,10 +4024,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00522,
-      "score": 46.7,
+      "score": 46.6,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 16.1,
+        "exploitation": 16.0,
         "severity": 15.6,
         "asset_value": 12,
         "exposure": 3
@@ -4103,28 +4103,6 @@
       "component": "pillow",
       "ecosystem": "PyPI",
       "installed": "8.1.0",
-      "id": "CVE-2026-96642",
-      "osv_id": "GHSA-3j72-p6qg-6xp7",
-      "summary": "Pillow: TarIO negative size field causes infinite CPU-spin loop",
-      "cvss": 7.1,
-      "attack_vector": "NETWORK",
-      "fixed_in": "13.0.0",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.00395,
-      "score": 45.7,
-      "priority": "P4",
-      "breakdown": {
-        "exploitation": 12.5,
-        "severity": 14.2,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "pillow",
-      "ecosystem": "PyPI",
-      "installed": "8.1.0",
       "id": "CVE-2021-28678",
       "osv_id": "GHSA-hjfx-8p6c-g7gx",
       "summary": "Insufficient Verification of Data Authenticity in Pillow",
@@ -4144,6 +4122,28 @@
       }
     },
     {
+      "component": "pillow",
+      "ecosystem": "PyPI",
+      "installed": "8.1.0",
+      "id": "CVE-2026-96642",
+      "osv_id": "GHSA-3j72-p6qg-6xp7",
+      "summary": "Pillow: TarIO negative size field causes infinite CPU-spin loop",
+      "cvss": 7.1,
+      "attack_vector": "NETWORK",
+      "fixed_in": "13.0.0",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.00395,
+      "score": 45.6,
+      "priority": "P4",
+      "breakdown": {
+        "exploitation": 12.4,
+        "severity": 14.2,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
       "component": "werkzeug",
       "ecosystem": "PyPI",
       "installed": "1.0.1",
@@ -4156,10 +4156,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00509,
-      "score": 45.4,
+      "score": 45.3,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 15.8,
+        "exploitation": 15.7,
         "severity": 10.6,
         "asset_value": 12,
         "exposure": 7
@@ -4183,28 +4183,6 @@
       "breakdown": {
         "exploitation": 15.6,
         "severity": 10.6,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "pillow",
-      "ecosystem": "PyPI",
-      "installed": "8.1.0",
-      "id": "CVE-2026-96637",
-      "osv_id": "GHSA-g842-9rc4-69pw",
-      "summary": "Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS",
-      "cvss": 7.1,
-      "attack_vector": "NETWORK",
-      "fixed_in": "13.0.0",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.00373,
-      "score": 44.8,
-      "priority": "P4",
-      "breakdown": {
-        "exploitation": 11.6,
-        "severity": 14.2,
         "asset_value": 12,
         "exposure": 7
       }
@@ -4249,6 +4227,28 @@
       "breakdown": {
         "exploitation": 15.1,
         "severity": 10.6,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
+      "component": "pillow",
+      "ecosystem": "PyPI",
+      "installed": "8.1.0",
+      "id": "CVE-2026-96637",
+      "osv_id": "GHSA-g842-9rc4-69pw",
+      "summary": "Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS",
+      "cvss": 7.1,
+      "attack_vector": "NETWORK",
+      "fixed_in": "13.0.0",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.00373,
+      "score": 44.7,
+      "priority": "P4",
+      "breakdown": {
+        "exploitation": 11.5,
+        "severity": 14.2,
         "asset_value": 12,
         "exposure": 7
       }
@@ -4552,10 +4552,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00441,
-      "score": 39.2,
+      "score": 39.1,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 14.0,
+        "exploitation": 13.9,
         "severity": 6.2,
         "asset_value": 12,
         "exposure": 7
@@ -4837,11 +4837,11 @@
       "fixed_in": "46.0.6",
       "in_kev": false,
       "ransomware": false,
-      "epss": 0.00215,
-      "score": 33.9,
+      "epss": 0.00212,
+      "score": 33.7,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 4.3,
+        "exploitation": 4.1,
         "severity": 10.6,
         "asset_value": 12,
         "exposure": 7
@@ -4926,10 +4926,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00235,
-      "score": 31.7,
+      "score": 31.6,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 5.3,
+        "exploitation": 5.2,
         "severity": 11.4,
         "asset_value": 12,
         "exposure": 3
@@ -4970,10 +4970,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00488,
-      "score": 30.3,
+      "score": 30.2,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 15.3,
+        "exploitation": 15.2,
         "severity": 0,
         "asset_value": 12,
         "exposure": 3
