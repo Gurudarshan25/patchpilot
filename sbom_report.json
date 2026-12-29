@@ -35,7 +35,7 @@
       "fixes": 44,
       "kev": 0,
       "max_score": 73.4,
-      "risk_total": 2481.9
+      "risk_total": 2482.1
     },
     {
       "component": "jackson-databind",
@@ -45,7 +45,7 @@
       "fixes": 50,
       "kev": 0,
       "max_score": 72.9,
-      "risk_total": 3254.7
+      "risk_total": 3255.1
     },
     {
       "component": "pyyaml",
@@ -75,7 +75,7 @@
       "fixes": 14,
       "kev": 0,
       "max_score": 70.2,
-      "risk_total": 609.8
+      "risk_total": 609.7
     },
     {
       "component": "lodash",
@@ -105,7 +105,7 @@
       "fixes": 11,
       "kev": 0,
       "max_score": 65.0,
-      "risk_total": 569.3
+      "risk_total": 569.4
     },
     {
       "component": "requests",
@@ -548,10 +548,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.0424,
-      "score": 70.6,
+      "score": 70.7,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 32.0,
+        "exploitation": 32.1,
         "severity": 19.6,
         "asset_value": 12,
         "exposure": 7
@@ -1372,6 +1372,72 @@
       }
     },
     {
+      "component": "jackson-databind",
+      "ecosystem": "Maven",
+      "installed": "2.9.10",
+      "id": "CVE-2020-36185",
+      "osv_id": "GHSA-8w26-6f25-cm9x",
+      "summary": "Unsafe Deserialization in jackson-databind",
+      "cvss": 8.1,
+      "attack_vector": "NETWORK",
+      "fixed_in": "2.9.10.8",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.04237,
+      "score": 67.3,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 32.1,
+        "severity": 16.2,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
+      "component": "jackson-databind",
+      "ecosystem": "Maven",
+      "installed": "2.9.10",
+      "id": "CVE-2020-36187",
+      "osv_id": "GHSA-r695-7vr9-jgc2",
+      "summary": "Unsafe Deserialization in jackson-databind",
+      "cvss": 8.1,
+      "attack_vector": "NETWORK",
+      "fixed_in": "2.9.10.8",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.04237,
+      "score": 67.3,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 32.1,
+        "severity": 16.2,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
+      "component": "jackson-databind",
+      "ecosystem": "Maven",
+      "installed": "2.9.10",
+      "id": "CVE-2020-36186",
+      "osv_id": "GHSA-v585-23hc-c647",
+      "summary": "Unsafe Deserialization in jackson-databind",
+      "cvss": 8.1,
+      "attack_vector": "NETWORK",
+      "fixed_in": "2.9.10.8",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.04237,
+      "score": 67.3,
+      "priority": "P3",
+      "breakdown": {
+        "exploitation": 32.1,
+        "severity": 16.2,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
       "component": "log4j-core",
       "ecosystem": "Maven",
       "installed": "2.14.1",
@@ -1441,28 +1507,6 @@
       "component": "jackson-databind",
       "ecosystem": "Maven",
       "installed": "2.9.10",
-      "id": "CVE-2020-36185",
-      "osv_id": "GHSA-8w26-6f25-cm9x",
-      "summary": "Unsafe Deserialization in jackson-databind",
-      "cvss": 8.1,
-      "attack_vector": "NETWORK",
-      "fixed_in": "2.9.10.8",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.04237,
-      "score": 67.2,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 32.0,
-        "severity": 16.2,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "jackson-databind",
-      "ecosystem": "Maven",
-      "installed": "2.9.10",
       "id": "CVE-2020-36181",
       "osv_id": "GHSA-cvm9-fjm9-3572",
       "summary": "Unsafe Deserialization in jackson-databind",
@@ -1472,50 +1516,6 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.04092,
-      "score": 67.2,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 32.0,
-        "severity": 16.2,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "jackson-databind",
-      "ecosystem": "Maven",
-      "installed": "2.9.10",
-      "id": "CVE-2020-36187",
-      "osv_id": "GHSA-r695-7vr9-jgc2",
-      "summary": "Unsafe Deserialization in jackson-databind",
-      "cvss": 8.1,
-      "attack_vector": "NETWORK",
-      "fixed_in": "2.9.10.8",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.04237,
-      "score": 67.2,
-      "priority": "P3",
-      "breakdown": {
-        "exploitation": 32.0,
-        "severity": 16.2,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "jackson-databind",
-      "ecosystem": "Maven",
-      "installed": "2.9.10",
-      "id": "CVE-2020-36186",
-      "osv_id": "GHSA-v585-23hc-c647",
-      "summary": "Unsafe Deserialization in jackson-databind",
-      "cvss": 8.1,
-      "attack_vector": "NETWORK",
-      "fixed_in": "2.9.10.8",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.04237,
       "score": 67.2,
       "priority": "P3",
       "breakdown": {
@@ -1956,10 +1956,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.02859,
-      "score": 64.6,
+      "score": 64.7,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 30.6,
+        "exploitation": 30.7,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -2968,10 +2968,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.01183,
-      "score": 55.1,
+      "score": 55.2,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 24.3,
+        "exploitation": 24.4,
         "severity": 11.8,
         "asset_value": 12,
         "exposure": 7
@@ -3597,6 +3597,28 @@
       "component": "pillow",
       "ecosystem": "PyPI",
       "installed": "8.1.0",
+      "id": "CVE-2021-28675",
+      "osv_id": "GHSA-g6rj-rv7j-xwp4",
+      "summary": "Pillow denial of service",
+      "cvss": 5.5,
+      "attack_vector": "LOCAL",
+      "fixed_in": "8.2.0",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.01196,
+      "score": 50.5,
+      "priority": "P4",
+      "breakdown": {
+        "exploitation": 24.5,
+        "severity": 11.0,
+        "asset_value": 12,
+        "exposure": 3
+      }
+    },
+    {
+      "component": "pillow",
+      "ecosystem": "PyPI",
+      "installed": "8.1.0",
       "id": "CVE-2026-54058",
       "osv_id": "GHSA-62p4-gmf7-7g93",
       "summary": "Pillow: Out-of-bounds read via attacker-controlled row stride on Pillow's mmap path (McIdas AREA files)",
@@ -3613,28 +3635,6 @@
         "severity": 16.6,
         "asset_value": 12,
         "exposure": 7
-      }
-    },
-    {
-      "component": "pillow",
-      "ecosystem": "PyPI",
-      "installed": "8.1.0",
-      "id": "CVE-2021-28675",
-      "osv_id": "GHSA-g6rj-rv7j-xwp4",
-      "summary": "Pillow denial of service",
-      "cvss": 5.5,
-      "attack_vector": "LOCAL",
-      "fixed_in": "8.2.0",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.01196,
-      "score": 50.4,
-      "priority": "P4",
-      "breakdown": {
-        "exploitation": 24.4,
-        "severity": 11.0,
-        "asset_value": 12,
-        "exposure": 3
       }
     },
     {
@@ -3869,11 +3869,11 @@
       "fixed_in": "4.2.22",
       "in_kev": false,
       "ransomware": false,
-      "epss": 0.00822,
-      "score": 47.7,
+      "epss": 0.00838,
+      "score": 47.9,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 20.7,
+        "exploitation": 20.9,
         "severity": 8.0,
         "asset_value": 12,
         "exposure": 7
@@ -4188,28 +4188,6 @@
       }
     },
     {
-      "component": "pillow",
-      "ecosystem": "PyPI",
-      "installed": "8.1.0",
-      "id": "CVE-2026-96637",
-      "osv_id": "GHSA-g842-9rc4-69pw",
-      "summary": "Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS",
-      "cvss": 7.1,
-      "attack_vector": "NETWORK",
-      "fixed_in": "13.0.0",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.00373,
-      "score": 44.7,
-      "priority": "P4",
-      "breakdown": {
-        "exploitation": 11.5,
-        "severity": 14.2,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
       "component": "django",
       "ecosystem": "PyPI",
       "installed": "3.2.0",
@@ -4249,6 +4227,28 @@
       "breakdown": {
         "exploitation": 15.0,
         "severity": 10.6,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
+      "component": "pillow",
+      "ecosystem": "PyPI",
+      "installed": "8.1.0",
+      "id": "CVE-2026-96637",
+      "osv_id": "GHSA-g842-9rc4-69pw",
+      "summary": "Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS",
+      "cvss": 7.1,
+      "attack_vector": "NETWORK",
+      "fixed_in": "13.0.0",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.00373,
+      "score": 44.6,
+      "priority": "P4",
+      "breakdown": {
+        "exploitation": 11.4,
+        "severity": 14.2,
         "asset_value": 12,
         "exposure": 7
       }
@@ -4354,10 +4354,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00262,
-      "score": 42.9,
+      "score": 42.8,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 6.5,
+        "exploitation": 6.4,
         "severity": 17.4,
         "asset_value": 12,
         "exposure": 7
@@ -4838,10 +4838,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00212,
-      "score": 33.7,
+      "score": 33.6,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 4.1,
+        "exploitation": 4.0,
         "severity": 10.6,
         "asset_value": 12,
         "exposure": 7
