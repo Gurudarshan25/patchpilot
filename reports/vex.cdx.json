@@ -3860,31 +3860,6 @@
       ]
     },
     {
-      "id": "CVE-2026-97689",
-      "affects": [
-        {
-          "ref": "pkg:pypi/urllib3@1.26.4"
-        }
-      ],
-      "analysis": {
-        "state": "in_triage",
-        "detail": "Known vulnerability in a used component; reachability not yet analysed.",
-        "response": [
-          "update"
-        ]
-      },
-      "source": {
-        "name": "NVD",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97689"
-      },
-      "ratings": [
-        {
-          "score": 8.9,
-          "method": "other"
-        }
-      ]
-    },
-    {
       "id": "CVE-2026-128067",
       "affects": [
         {
@@ -3930,6 +3905,31 @@
       "ratings": [
         {
           "score": 6.3,
+          "method": "other"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-97689",
+      "affects": [
+        {
+          "ref": "pkg:pypi/urllib3@1.26.4"
+        }
+      ],
+      "analysis": {
+        "state": "in_triage",
+        "detail": "Known vulnerability in a used component; reachability not yet analysed.",
+        "response": [
+          "update"
+        ]
+      },
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97689"
+      },
+      "ratings": [
+        {
+          "score": 8.9,
           "method": "other"
         }
       ]
@@ -4354,31 +4354,6 @@
       ]
     },
     {
-      "id": "CVE-2026-26007",
-      "affects": [
-        {
-          "ref": "pkg:pypi/cryptography@3.3.1"
-        }
-      ],
-      "analysis": {
-        "state": "in_triage",
-        "detail": "Known vulnerability in a used component; reachability not yet analysed.",
-        "response": [
-          "update"
-        ]
-      },
-      "source": {
-        "name": "NVD",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-26007"
-      },
-      "ratings": [
-        {
-          "score": 8.2,
-          "method": "other"
-        }
-      ]
-    },
-    {
       "id": "CVE-2024-45231",
       "affects": [
         {
@@ -4399,6 +4374,31 @@
       "ratings": [
         {
           "score": 3.7,
+          "method": "other"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-26007",
+      "affects": [
+        {
+          "ref": "pkg:pypi/cryptography@3.3.1"
+        }
+      ],
+      "analysis": {
+        "state": "in_triage",
+        "detail": "Known vulnerability in a used component; reachability not yet analysed.",
+        "response": [
+          "update"
+        ]
+      },
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-26007"
+      },
+      "ratings": [
+        {
+          "score": 8.2,
           "method": "other"
         }
       ]
@@ -4604,31 +4604,6 @@
       ]
     },
     {
-      "id": "CVE-2026-96637",
-      "affects": [
-        {
-          "ref": "pkg:pypi/pillow@8.1.0"
-        }
-      ],
-      "analysis": {
-        "state": "in_triage",
-        "detail": "Known vulnerability in a used component; reachability not yet analysed.",
-        "response": [
-          "update"
-        ]
-      },
-      "source": {
-        "name": "NVD",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96637"
-      },
-      "ratings": [
-        {
-          "score": 7.1,
-          "method": "other"
-        }
-      ]
-    },
-    {
       "id": "CVE-2026-84429",
       "affects": [
         {
@@ -4674,6 +4649,31 @@
       "ratings": [
         {
           "score": 5.3,
+          "method": "other"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-96637",
+      "affects": [
+        {
+          "ref": "pkg:pypi/pillow@8.1.0"
+        }
+      ],
+      "analysis": {
+        "state": "in_triage",
+        "detail": "Known vulnerability in a used component; reachability not yet analysed.",
+        "response": [
+          "update"
+        ]
+      },
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96637"
+      },
+      "ratings": [
+        {
+          "score": 7.1,
           "method": "other"
         }
       ]
@@ -5123,31 +5123,6 @@
       ]
     },
     {
-      "id": "CVE-2026-77310",
-      "affects": [
-        {
-          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.9.10"
-        }
-      ],
-      "analysis": {
-        "state": "in_triage",
-        "detail": "Known vulnerability in a used component; reachability not yet analysed.",
-        "response": [
-          "update"
-        ]
-      },
-      "source": {
-        "name": "NVD",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77310"
-      },
-      "ratings": [
-        {
-          "score": 5.3,
-          "method": "other"
-        }
-      ]
-    },
-    {
       "id": "CVE-2026-48587",
       "affects": [
         {
@@ -5168,6 +5143,31 @@
       "ratings": [
         {
           "score": 3.1,
+          "method": "other"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-77310",
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.9.10"
+        }
+      ],
+      "analysis": {
+        "state": "in_triage",
+        "detail": "Known vulnerability in a used component; reachability not yet analysed.",
+        "response": [
+          "update"
+        ]
+      },
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77310"
+      },
+      "ratings": [
+        {
+          "score": 5.3,
           "method": "other"
         }
       ]
@@ -5344,31 +5344,6 @@
       ]
     },
     {
-      "id": "CVE-2026-87975",
-      "affects": [
-        {
-          "ref": "pkg:pypi/django@3.2.0"
-        }
-      ],
-      "analysis": {
-        "state": "in_triage",
-        "detail": "Known vulnerability in a used component; reachability not yet analysed.",
-        "response": [
-          "update"
-        ]
-      },
-      "source": {
-        "name": "NVD",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87975"
-      },
-      "ratings": [
-        {
-          "score": 4.3,
-          "method": "other"
-        }
-      ]
-    },
-    {
       "id": "CVE-2026-8404",
       "affects": [
         {
@@ -5389,6 +5364,31 @@
       "ratings": [
         {
           "score": 3.1,
+          "method": "other"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-87975",
+      "affects": [
+        {
+          "ref": "pkg:pypi/django@3.2.0"
+        }
+      ],
+      "analysis": {
+        "state": "in_triage",
+        "detail": "Known vulnerability in a used component; reachability not yet analysed.",
+        "response": [
+          "update"
+        ]
+      },
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87975"
+      },
+      "ratings": [
+        {
+          "score": 4.3,
           "method": "other"
         }
       ]

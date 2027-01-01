@@ -25,7 +25,7 @@
       "fixes": 72,
       "kev": 1,
       "max_score": 76.6,
-      "risk_total": 3767.9
+      "risk_total": 3767.4
     },
     {
       "component": "django",
@@ -35,7 +35,7 @@
       "fixes": 44,
       "kev": 0,
       "max_score": 73.4,
-      "risk_total": 2482.2
+      "risk_total": 2483.2
     },
     {
       "component": "jackson-databind",
@@ -45,7 +45,7 @@
       "fixes": 50,
       "kev": 0,
       "max_score": 72.9,
-      "risk_total": 3255.3
+      "risk_total": 3255.4
     },
     {
       "component": "pyyaml",
@@ -95,7 +95,7 @@
       "fixes": 10,
       "kev": 0,
       "max_score": 65.3,
-      "risk_total": 507.1
+      "risk_total": 506.9
     },
     {
       "component": "urllib3",
@@ -105,7 +105,7 @@
       "fixes": 11,
       "kev": 0,
       "max_score": 65.0,
-      "risk_total": 569.7
+      "risk_total": 569.6
     },
     {
       "component": "requests",
@@ -613,11 +613,11 @@
       "fixed_in": "2.9.10.4",
       "in_kev": false,
       "ransomware": false,
-      "epss": 0.08028,
-      "score": 69.9,
+      "epss": 0.08812,
+      "score": 70.0,
       "priority": "P3",
       "breakdown": {
-        "exploitation": 33.3,
+        "exploitation": 33.4,
         "severity": 17.6,
         "asset_value": 12,
         "exposure": 7
@@ -3528,28 +3528,6 @@
       }
     },
     {
-      "component": "urllib3",
-      "ecosystem": "PyPI",
-      "installed": "1.26.4",
-      "id": "CVE-2026-97689",
-      "osv_id": "GHSA-vxq7-64xx-v4gw",
-      "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
-      "cvss": 8.9,
-      "attack_vector": "NETWORK",
-      "fixed_in": "2.8.0",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.0044,
-      "score": 50.7,
-      "priority": "P4",
-      "breakdown": {
-        "exploitation": 13.9,
-        "severity": 17.8,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
       "component": "pillow",
       "ecosystem": "PyPI",
       "installed": "8.1.0",
@@ -3589,6 +3567,28 @@
       "breakdown": {
         "exploitation": 19.1,
         "severity": 12.6,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
+      "component": "urllib3",
+      "ecosystem": "PyPI",
+      "installed": "1.26.4",
+      "id": "CVE-2026-97689",
+      "osv_id": "GHSA-vxq7-64xx-v4gw",
+      "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
+      "cvss": 8.9,
+      "attack_vector": "NETWORK",
+      "fixed_in": "2.8.0",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.0044,
+      "score": 50.6,
+      "priority": "P4",
+      "breakdown": {
+        "exploitation": 13.8,
+        "severity": 17.8,
         "asset_value": 12,
         "exposure": 7
       }
@@ -3892,10 +3892,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00418,
-      "score": 47.2,
+      "score": 47.1,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 13.2,
+        "exploitation": 13.1,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -3968,6 +3968,28 @@
       }
     },
     {
+      "component": "django",
+      "ecosystem": "PyPI",
+      "installed": "3.2.0",
+      "id": "CVE-2024-45231",
+      "osv_id": "GHSA-rrqc-c2jx-6jgv",
+      "summary": "Django allows enumeration of user e-mail addresses",
+      "cvss": 3.7,
+      "attack_vector": "NETWORK",
+      "fixed_in": "4.2.16",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.00788,
+      "score": 46.7,
+      "priority": "P4",
+      "breakdown": {
+        "exploitation": 20.3,
+        "severity": 7.4,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
       "component": "cryptography",
       "ecosystem": "PyPI",
       "installed": "3.3.1",
@@ -3985,28 +4007,6 @@
       "breakdown": {
         "exploitation": 11.3,
         "severity": 16.4,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "django",
-      "ecosystem": "PyPI",
-      "installed": "3.2.0",
-      "id": "CVE-2024-45231",
-      "osv_id": "GHSA-rrqc-c2jx-6jgv",
-      "summary": "Django allows enumeration of user e-mail addresses",
-      "cvss": 3.7,
-      "attack_vector": "NETWORK",
-      "fixed_in": "4.2.16",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.00781,
-      "score": 46.6,
-      "priority": "P4",
-      "breakdown": {
-        "exploitation": 20.2,
-        "severity": 7.4,
         "asset_value": 12,
         "exposure": 7
       }
@@ -4046,10 +4046,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00385,
-      "score": 46.0,
+      "score": 45.9,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 12.0,
+        "exploitation": 11.9,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -4068,10 +4068,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00385,
-      "score": 46.0,
+      "score": 45.9,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 12.0,
+        "exploitation": 11.9,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -4090,10 +4090,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00385,
-      "score": 46.0,
+      "score": 45.9,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 12.0,
+        "exploitation": 11.9,
         "severity": 15.0,
         "asset_value": 12,
         "exposure": 7
@@ -4156,10 +4156,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00509,
-      "score": 45.3,
+      "score": 45.2,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 15.7,
+        "exploitation": 15.6,
         "severity": 10.6,
         "asset_value": 12,
         "exposure": 7
@@ -4183,28 +4183,6 @@
       "breakdown": {
         "exploitation": 15.5,
         "severity": 10.6,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "pillow",
-      "ecosystem": "PyPI",
-      "installed": "8.1.0",
-      "id": "CVE-2026-96637",
-      "osv_id": "GHSA-g842-9rc4-69pw",
-      "summary": "Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS",
-      "cvss": 7.1,
-      "attack_vector": "NETWORK",
-      "fixed_in": "13.0.0",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.00373,
-      "score": 44.7,
-      "priority": "P4",
-      "breakdown": {
-        "exploitation": 11.5,
-        "severity": 14.2,
         "asset_value": 12,
         "exposure": 7
       }
@@ -4249,6 +4227,28 @@
       "breakdown": {
         "exploitation": 15.0,
         "severity": 10.6,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
+      "component": "pillow",
+      "ecosystem": "PyPI",
+      "installed": "8.1.0",
+      "id": "CVE-2026-96637",
+      "osv_id": "GHSA-g842-9rc4-69pw",
+      "summary": "Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS",
+      "cvss": 7.1,
+      "attack_vector": "NETWORK",
+      "fixed_in": "13.0.0",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.00373,
+      "score": 44.6,
+      "priority": "P4",
+      "breakdown": {
+        "exploitation": 11.4,
+        "severity": 14.2,
         "asset_value": 12,
         "exposure": 7
       }
@@ -4650,6 +4650,28 @@
       }
     },
     {
+      "component": "django",
+      "ecosystem": "PyPI",
+      "installed": "3.2.0",
+      "id": "CVE-2026-48587",
+      "osv_id": "GHSA-923m-gv2p-w5qp",
+      "summary": "Django: has_vary_header may expose cached responses when Vary values contain whitespace",
+      "cvss": 3.1,
+      "attack_vector": "NETWORK",
+      "fixed_in": "5.2.15",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.00381,
+      "score": 37.0,
+      "priority": "P4",
+      "breakdown": {
+        "exploitation": 11.8,
+        "severity": 6.2,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
       "component": "jackson-databind",
       "ecosystem": "Maven",
       "installed": "2.9.10",
@@ -4667,28 +4689,6 @@
       "breakdown": {
         "exploitation": 6.9,
         "severity": 10.6,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "django",
-      "ecosystem": "PyPI",
-      "installed": "3.2.0",
-      "id": "CVE-2026-48587",
-      "osv_id": "GHSA-923m-gv2p-w5qp",
-      "summary": "Django: has_vary_header may expose cached responses when Vary values contain whitespace",
-      "cvss": 3.1,
-      "attack_vector": "NETWORK",
-      "fixed_in": "5.2.15",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.00367,
-      "score": 36.4,
-      "priority": "P4",
-      "breakdown": {
-        "exploitation": 11.2,
-        "severity": 6.2,
         "asset_value": 12,
         "exposure": 7
       }
@@ -4750,10 +4750,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00361,
-      "score": 36.2,
+      "score": 36.1,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 11.0,
+        "exploitation": 10.9,
         "severity": 6.2,
         "asset_value": 12,
         "exposure": 7
@@ -4772,10 +4772,10 @@
       "in_kev": false,
       "ransomware": false,
       "epss": 0.00521,
-      "score": 36.2,
+      "score": 36.1,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 16.0,
+        "exploitation": 15.9,
         "severity": 5.2,
         "asset_value": 12,
         "exposure": 3
@@ -4851,6 +4851,28 @@
       "component": "django",
       "ecosystem": "PyPI",
       "installed": "3.2.0",
+      "id": "CVE-2026-8404",
+      "osv_id": "GHSA-8cjm-8mp7-r2xf",
+      "summary": "Django: UpdateCacheMiddleware may disclose cached responses due to case-sensitive Cache-Control handling",
+      "cvss": 3.1,
+      "attack_vector": "NETWORK",
+      "fixed_in": "5.2.15",
+      "in_kev": false,
+      "ransomware": false,
+      "epss": 0.00279,
+      "score": 32.5,
+      "priority": "P4",
+      "breakdown": {
+        "exploitation": 7.3,
+        "severity": 6.2,
+        "asset_value": 12,
+        "exposure": 7
+      }
+    },
+    {
+      "component": "django",
+      "ecosystem": "PyPI",
+      "installed": "3.2.0",
       "id": "CVE-2026-87975",
       "osv_id": "GHSA-x869-hccf-fv7r",
       "summary": "Django model formsets with editable primary keys allow forged deletion of objects outside the limiting queryset",
@@ -4865,28 +4887,6 @@
       "breakdown": {
         "exploitation": 4.8,
         "severity": 8.6,
-        "asset_value": 12,
-        "exposure": 7
-      }
-    },
-    {
-      "component": "django",
-      "ecosystem": "PyPI",
-      "installed": "3.2.0",
-      "id": "CVE-2026-8404",
-      "osv_id": "GHSA-8cjm-8mp7-r2xf",
-      "summary": "Django: UpdateCacheMiddleware may disclose cached responses due to case-sensitive Cache-Control handling",
-      "cvss": 3.1,
-      "attack_vector": "NETWORK",
-      "fixed_in": "5.2.15",
-      "in_kev": false,
-      "ransomware": false,
-      "epss": 0.00274,
-      "score": 32.3,
-      "priority": "P4",
-      "breakdown": {
-        "exploitation": 7.1,
-        "severity": 6.2,
         "asset_value": 12,
         "exposure": 7
       }
@@ -4947,11 +4947,11 @@
       "fixed_in": "5.2.15",
       "in_kev": false,
       "ransomware": false,
-      "epss": 0.00245,
-      "score": 30.8,
+      "epss": 0.00249,
+      "score": 31.0,
       "priority": "P4",
       "breakdown": {
-        "exploitation": 5.6,
+        "exploitation": 5.8,
         "severity": 6.2,
         "asset_value": 12,
         "exposure": 7
